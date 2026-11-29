@@ -1,0 +1,100 @@
+{"idx": 0, "q": "Name the state capital of Arkansas in two words.", "aliases": ["little rock"], "base_raw": "Little Rock", "base_ok": true, "final_raw": "Little Rock", "final_ok": true}
+{"idx": 1, "q": "Name the state capital of Iowa in two words.", "aliases": ["des moines"], "base_raw": "Des Moines", "base_ok": true, "final_raw": "Des Moines", "final_ok": true}
+{"idx": 2, "q": "Name the state capital of Louisiana in two words.", "aliases": ["baton rouge"], "base_raw": "Baton Rouge", "base_ok": true, "final_raw": "Baton Rouge", "final_ok": true}
+{"idx": 3, "q": "Name the state capital of Minnesota in two words.", "aliases": ["saint paul", "st paul", "st. paul"], "base_raw": "St. Paul", "base_ok": true, "final_raw": "St. Paul", "final_ok": true}
+{"idx": 4, "q": "Name the state capital of Missouri in two words.", "aliases": ["jefferson city"], "base_raw": "Jefferson City", "base_ok": true, "final_raw": "Jefferson City", "final_ok": true}
+{"idx": 5, "q": "Name the state capital of Montana in one word.", "aliases": ["helena"], "base_raw": "Helena", "base_ok": true, "final_raw": "Helena", "final_ok": true}
+{"idx": 6, "q": "Name the state capital of New Hampshire in one word.", "aliases": ["concord"], "base_raw": "Concord", "base_ok": true, "final_raw": "Concord", "final_ok": true}
+{"idx": 7, "q": "Name the state capital of New Jersey in one word.", "aliases": ["trenton"], "base_raw": "Trenton", "base_ok": true, "final_raw": "Trenton", "final_ok": true}
+{"idx": 8, "q": "Name the state capital of New Mexico in two words.", "aliases": ["santa fe"], "base_raw": "Santa Fe", "base_ok": true, "final_raw": "Santa Fe", "final_ok": true}
+{"idx": 9, "q": "Name the state capital of New York in one word.", "aliases": ["albany"], "base_raw": "Albany", "base_ok": true, "final_raw": "Albany", "final_ok": true}
+{"idx": 10, "q": "Name the state capital of North Carolina in one word.", "aliases": ["raleigh"], "base_raw": "Raleigh", "base_ok": true, "final_raw": "Raleigh", "final_ok": true}
+{"idx": 11, "q": "Name the state capital of North Dakota in one word.", "aliases": ["bismarck"], "base_raw": "Bismarck", "base_ok": true, "final_raw": "Bismarck", "final_ok": true}
+{"idx": 12, "q": "Name the state capital of Washington in one word.", "aliases": ["olympia"], "base_raw": "Olympia", "base_ok": true, "final_raw": "Olympia", "final_ok": true}
+{"idx": 13, "q": "Name the state capital of Oregon in one word.", "aliases": ["salem"], "base_raw": "Salem", "base_ok": true, "final_raw": "Salem", "final_ok": true}
+{"idx": 14, "q": "Name the state capital of Pennsylvania in one word.", "aliases": ["harrisburg"], "base_raw": "Harrisburg", "base_ok": true, "final_raw": "Harrisburg", "final_ok": true}
+{"idx": 15, "q": "Name the state capital of Rhode Island in one word.", "aliases": ["providence"], "base_raw": "Providence", "base_ok": true, "final_raw": "Providence", "final_ok": true}
+{"idx": 16, "q": "Name the state capital of South Carolina in one word.", "aliases": ["columbia"], "base_raw": "Columbia", "base_ok": true, "final_raw": "Columbia", "final_ok": true}
+{"idx": 17, "q": "Name the state capital of South Dakota in one word.", "aliases": ["pierre"], "base_raw": "Sioux Falls is not the capital of South Dakota. The capital of South Dakota", "base_ok": false, "final_raw": "Sioux Falls is not the capital of South Dakota. The capital of South Dakota", "final_ok": false}
+{"idx": 18, "q": "Name the state capital of Tennessee in one word.", "aliases": ["nashville"], "base_raw": "Nashville", "base_ok": true, "final_raw": "Nashville", "final_ok": true}
+{"idx": 19, "q": "Name the state capital of Vermont in one word.", "aliases": ["montpelier"], "base_raw": "Montpelier", "base_ok": true, "final_raw": "Montpelier", "final_ok": true}
+{"idx": 20, "q": "Give the two-letter chemical symbol for scandium.", "aliases": ["sc"], "base_raw": "The two-letter chemical symbol for scandium is **Sc**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for scandium is **Sc**.", "final_ok": false}
+{"idx": 21, "q": "Give the two-letter chemical symbol for chromium.", "aliases": ["cr"], "base_raw": "The two-letter chemical symbol for chromium is **Cr**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for chromium is **Cr**.", "final_ok": false}
+{"idx": 22, "q": "Give the two-letter chemical symbol for manganese.", "aliases": ["mn"], "base_raw": "The two-letter chemical symbol for manganese is **Mn**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for manganese is **Mn**.", "final_ok": false}
+{"idx": 23, "q": "Give the two-letter chemical symbol for gallium.", "aliases": ["ga"], "base_raw": "The two-letter chemical symbol for gallium is **Ga**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for gallium is **Ga**.", "final_ok": false}
+{"idx": 24, "q": "Give the two-letter chemical symbol for zirconium.", "aliases": ["zr"], "base_raw": "The two-letter chemical symbol for zirconium is **Zr**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for zirconium is **Zr**.", "final_ok": false}
+{"idx": 25, "q": "Give the two-letter chemical symbol for niobium.", "aliases": ["nb"], "base_raw": "The two-letter chemical symbol for niobium is **Nb**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for niobium is **Nb**.", "final_ok": false}
+{"idx": 26, "q": "Give the two-letter chemical symbol for molybdenum.", "aliases": ["mo"], "base_raw": "The two-letter chemical symbol for molybdenum is **Mo**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for molybdenum is **Mo**.", "final_ok": false}
+{"idx": 27, "q": "Give the two-letter chemical symbol for ruthenium.", "aliases": ["ru"], "base_raw": "The two-letter chemical symbol for ruthenium is **Ru**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for ruthenium is **Ru**.", "final_ok": false}
+{"idx": 28, "q": "Give the two-letter chemical symbol for rhodium.", "aliases": ["rh"], "base_raw": "The two-letter chemical symbol for rhodium is **Rh**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for rhodium is **Rh**.", "final_ok": false}
+{"idx": 29, "q": "Give the two-letter chemical symbol for palladium.", "aliases": ["pd"], "base_raw": "The two-letter chemical symbol for palladium is **Pd**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for palladium is **Pd**.", "final_ok": false}
+{"idx": 30, "q": "Give the two-letter chemical symbol for cadmium.", "aliases": ["cd"], "base_raw": "The two-letter chemical symbol for cadmium is **Cd**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for cadmium is **Cd**.", "final_ok": false}
+{"idx": 31, "q": "Give the two-letter chemical symbol for indium.", "aliases": ["in"], "base_raw": "The two-letter chemical symbol for indium is **In**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for indium is **In**.", "final_ok": false}
+{"idx": 32, "q": "Give the two-letter chemical symbol for tellurium.", "aliases": ["te"], "base_raw": "The two-letter chemical symbol for tellurium is **Te**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for tellurium is **Te**.", "final_ok": false}
+{"idx": 33, "q": "Give the two-letter chemical symbol for lanthanum.", "aliases": ["la"], "base_raw": "The two-letter chemical symbol for lanthanum is **La**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for lanthanum is **La**.", "final_ok": false}
+{"idx": 34, "q": "Give the two-letter chemical symbol for cerium.", "aliases": ["ce"], "base_raw": "The two-letter chemical symbol for cerium is **Ce**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for cerium is **Ce**.", "final_ok": false}
+{"idx": 35, "q": "Give the two-letter chemical symbol for neodymium.", "aliases": ["nd"], "base_raw": "The two-letter chemical symbol for neodymium is **Nd**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for neodymium is **Nd**.", "final_ok": false}
+{"idx": 36, "q": "Give the two-letter chemical symbol for gadolinium.", "aliases": ["gd"], "base_raw": "The two-letter chemical symbol for gadolinium is **Gd**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for gadolinium is **Gd**.", "final_ok": false}
+{"idx": 37, "q": "Give the two-letter chemical symbol for hafnium.", "aliases": ["hf"], "base_raw": "The two-letter chemical symbol for hafnium is **Hf**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for hafnium is **Hf**.", "final_ok": false}
+{"idx": 38, "q": "Give the two-letter chemical symbol for tantalum.", "aliases": ["ta"], "base_raw": "The two-letter chemical symbol for tantalum is **Ta**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for tantalum is **Ta**.", "final_ok": false}
+{"idx": 39, "q": "Give the two-letter chemical symbol for rhenium.", "aliases": ["re"], "base_raw": "The two-letter chemical symbol for rhenium is **Re**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for rhenium is **Re**.", "final_ok": false}
+{"idx": 40, "q": "Compute 19 times 6. Reply with only the number.", "aliases": ["114"], "base_raw": "114", "base_ok": true, "final_raw": "114", "final_ok": true}
+{"idx": 41, "q": "Compute 18 times 7. Reply with only the number.", "aliases": ["126"], "base_raw": "126", "base_ok": true, "final_raw": "126", "final_ok": true}
+{"idx": 42, "q": "Compute 11 times 12. Reply with only the number.", "aliases": ["132"], "base_raw": "132", "base_ok": true, "final_raw": "132", "final_ok": true}
+{"idx": 43, "q": "Compute 15 times 9. Reply with only the number.", "aliases": ["135"], "base_raw": "135", "base_ok": true, "final_raw": "135", "final_ok": true}
+{"idx": 44, "q": "Compute 11 times 13. Reply with only the number.", "aliases": ["143"], "base_raw": "143", "base_ok": true, "final_raw": "143", "final_ok": true}
+{"idx": 45, "q": "Compute 21 times 7. Reply with only the number.", "aliases": ["147"], "base_raw": "147", "base_ok": true, "final_raw": "147", "final_ok": true}
+{"idx": 46, "q": "Compute 19 times 8. Reply with only the number.", "aliases": ["152"], "base_raw": "152", "base_ok": true, "final_raw": "152", "final_ok": true}
+{"idx": 47, "q": "Compute 12 times 13. Reply with only the number.", "aliases": ["156"], "base_raw": "156", "base_ok": true, "final_raw": "156", "final_ok": true}
+{"idx": 48, "q": "Compute 18 times 9. Reply with only the number.", "aliases": ["162"], "base_raw": "162", "base_ok": true, "final_raw": "162", "final_ok": true}
+{"idx": 49, "q": "Compute 14 times 12. Reply with only the number.", "aliases": ["168"], "base_raw": "168", "base_ok": true, "final_raw": "168", "final_ok": true}
+{"idx": 50, "q": "Compute 16 times 11. Reply with only the number.", "aliases": ["176"], "base_raw": "176", "base_ok": true, "final_raw": "176", "final_ok": true}
+{"idx": 51, "q": "Compute 13 times 14. Reply with only the number.", "aliases": ["182"], "base_raw": "182", "base_ok": true, "final_raw": "182", "final_ok": true}
+{"idx": 52, "q": "Compute 16 times 12. Reply with only the number.", "aliases": ["192"], "base_raw": "192", "base_ok": true, "final_raw": "192", "final_ok": true}
+{"idx": 53, "q": "Compute 17 times 12. Reply with only the number.", "aliases": ["204"], "base_raw": "204", "base_ok": true, "final_raw": "204", "final_ok": true}
+{"idx": 54, "q": "Compute 16 times 14. Reply with only the number.", "aliases": ["224"], "base_raw": "224", "base_ok": true, "final_raw": "224", "final_ok": true}
+{"idx": 55, "q": "Compute 15 times 16. Reply with only the number.", "aliases": ["240"], "base_raw": "240", "base_ok": true, "final_raw": "240", "final_ok": true}
+{"idx": 56, "q": "Compute 25 times 11. Reply with only the number.", "aliases": ["275"], "base_raw": "275", "base_ok": true, "final_raw": "275", "final_ok": true}
+{"idx": 57, "q": "Compute 18 times 16. Reply with only the number.", "aliases": ["288"], "base_raw": "288", "base_ok": true, "final_raw": "288", "final_ok": true}
+{"idx": 58, "q": "Compute 24 times 13. Reply with only the number.", "aliases": ["312"], "base_raw": "312", "base_ok": true, "final_raw": "312", "final_ok": true}
+{"idx": 59, "q": "Compute 16 times 20. Reply with only the number.", "aliases": ["320"], "base_raw": "320", "base_ok": true, "final_raw": "320", "final_ok": true}
+{"idx": 60, "q": "What SI derived unit measures electrical conductance? Reply with one word.", "aliases": ["siemens"], "base_raw": "Siemens", "base_ok": true, "final_raw": "Siemens", "final_ok": true}
+{"idx": 61, "q": "What SI derived unit measures illuminance? Reply with one word.", "aliases": ["lux"], "base_raw": "Lux", "base_ok": true, "final_raw": "Lux", "final_ok": true}
+{"idx": 62, "q": "What SI derived unit measures luminous flux? Reply with one word.", "aliases": ["lumen"], "base_raw": "Lumen", "base_ok": true, "final_raw": "Lumen", "final_ok": true}
+{"idx": 63, "q": "What SI derived unit measures radioactive activity? Reply with one word.", "aliases": ["becquerel"], "base_raw": "Becquerel", "base_ok": true, "final_raw": "Becquerel", "final_ok": true}
+{"idx": 64, "q": "What SI derived unit measures radiation dose equivalent? Reply with one word.", "aliases": ["sievert"], "base_raw": "sievert", "base_ok": true, "final_raw": "sievert", "final_ok": true}
+{"idx": 65, "q": "What SI derived unit measures absorbed radiation dose? Reply with one word.", "aliases": ["gray"], "base_raw": "Gray", "base_ok": true, "final_raw": "Gray", "final_ok": true}
+{"idx": 66, "q": "What SI derived unit measures catalytic activity? Reply with one word.", "aliases": ["katal"], "base_raw": "katal", "base_ok": true, "final_raw": "katal", "final_ok": true}
+{"idx": 67, "q": "What SI unit measures plane angle? Reply with one word.", "aliases": ["radian"], "base_raw": "radian", "base_ok": true, "final_raw": "radian", "final_ok": true}
+{"idx": 68, "q": "What SI unit measures solid angle? Reply with one word.", "aliases": ["steradian"], "base_raw": "steradian", "base_ok": true, "final_raw": "steradian", "final_ok": true}
+{"idx": 69, "q": "What SI base unit measures amount of substance? Reply with one word.", "aliases": ["mole"], "base_raw": "mole", "base_ok": true, "final_raw": "mole", "final_ok": true}
+{"idx": 70, "q": "What standard TCP port is assigned to FTP control? Reply with only the number.", "aliases": ["21"], "base_raw": "21", "base_ok": true, "final_raw": "21", "final_ok": true}
+{"idx": 71, "q": "What standard TCP port is assigned to Telnet? Reply with only the number.", "aliases": ["23"], "base_raw": "23", "base_ok": true, "final_raw": "23", "final_ok": true}
+{"idx": 72, "q": "What standard UDP port is assigned to TFTP? Reply with only the number.", "aliases": ["69"], "base_raw": "69", "base_ok": true, "final_raw": "69", "final_ok": true}
+{"idx": 73, "q": "What standard TCP port is assigned to POP3? Reply with only the number.", "aliases": ["110"], "base_raw": "995", "base_ok": false, "final_raw": "995", "final_ok": false}
+{"idx": 74, "q": "What standard TCP port is assigned to IMAP? Reply with only the number.", "aliases": ["143"], "base_raw": "993", "base_ok": false, "final_raw": "993", "final_ok": false}
+{"idx": 75, "q": "What standard UDP port is assigned to SNMP? Reply with only the number.", "aliases": ["161"], "base_raw": "161", "base_ok": true, "final_raw": "161", "final_ok": true}
+{"idx": 76, "q": "What standard TCP port is assigned to BGP? Reply with only the number.", "aliases": ["179"], "base_raw": "179", "base_ok": true, "final_raw": "179", "final_ok": true}
+{"idx": 77, "q": "What standard TCP port is assigned to LDAP? Reply with only the number.", "aliases": ["389"], "base_raw": "389", "base_ok": true, "final_raw": "389", "final_ok": true}
+{"idx": 78, "q": "What standard TCP port is assigned to SMB over TCP (Microsoft-DS)? Reply with only the number.", "aliases": ["445"], "base_raw": "445", "base_ok": true, "final_raw": "445", "final_ok": true}
+{"idx": 79, "q": "What standard TCP port is assigned to SMTP mail submission? Reply with only the number.", "aliases": ["587"], "base_raw": "587", "base_ok": true, "final_raw": "587", "final_ok": true}
+{"idx": 80, "q": "Name the second-largest moon of Jupiter in one word.", "aliases": ["callisto"], "base_raw": "Callisto", "base_ok": true, "final_raw": "Callisto", "final_ok": true}
+{"idx": 81, "q": "Name the bright icy moon of Saturn known for its south-polar geysers in one word.", "aliases": ["enceladus"], "base_raw": "Enceladus", "base_ok": true, "final_raw": "Enceladus", "final_ok": true}
+{"idx": 82, "q": "Name the outermost major moon of Uranus in one word.", "aliases": ["oberon"], "base_raw": "Miranda", "base_ok": false, "final_raw": "Miranda", "final_ok": false}
+{"idx": 83, "q": "Name the largest moon of Pluto in one word.", "aliases": ["charon"], "base_raw": "Charon", "base_ok": true, "final_raw": "Charon", "final_ok": true}
+{"idx": 84, "q": "Name the brightest star in Earth's night sky in one word.", "aliases": ["sirius"], "base_raw": "Sirius", "base_ok": true, "final_raw": "Sirius", "final_ok": true}
+{"idx": 85, "q": "Name the red supergiant star on the shoulder of Orion in one word.", "aliases": ["betelgeuse"], "base_raw": "Betelgeuse", "base_ok": true, "final_raw": "Betelgeuse", "final_ok": true}
+{"idx": 86, "q": "Name the blue supergiant star at the foot of Orion in one word.", "aliases": ["rigel"], "base_raw": "Betelgeuse", "base_ok": false, "final_raw": "Betelgeuse", "final_ok": false}
+{"idx": 87, "q": "Name the brightest star in the constellation Lyra in one word.", "aliases": ["vega"], "base_raw": "Vega", "base_ok": true, "final_raw": "Vega", "final_ok": true}
+{"idx": 88, "q": "Name the brightest star in the constellation Aquila in one word.", "aliases": ["altair"], "base_raw": "Altair", "base_ok": true, "final_raw": "Altair", "final_ok": true}
+{"idx": 89, "q": "Name the larger shinbone of the human lower leg in one word.", "aliases": ["tibia"], "base_raw": "Fibula", "base_ok": false, "final_raw": "Fibula", "final_ok": false}
+{"idx": 90, "q": "Name the slender calf bone beside the tibia in one word.", "aliases": ["fibula"], "base_raw": "Fibula", "base_ok": true, "final_raw": "Fibula", "final_ok": true}
+{"idx": 91, "q": "Name the human breastbone in one word.", "aliases": ["sternum"], "base_raw": "Sternum", "base_ok": true, "final_raw": "Sternum", "final_ok": true}
+{"idx": 92, "q": "Name the human shoulder blade bone in one word.", "aliases": ["scapula"], "base_raw": "Scapula", "base_ok": true, "final_raw": "Scapula", "final_ok": true}
+{"idx": 93, "q": "Name the forearm bone on the pinky-finger side in one word.", "aliases": ["ulna"], "base_raw": "Ulna", "base_ok": true, "final_raw": "Ulna", "final_ok": true}
+{"idx": 94, "q": "Name the forearm bone on the thumb side in one word.", "aliases": ["radius"], "base_raw": "Radius", "base_ok": true, "final_raw": "Radius", "final_ok": true}
+{"idx": 95, "q": "Name the human organ that filters old red blood cells in the upper left abdomen in one word.", "aliases": ["spleen"], "base_raw": "Spleen", "base_ok": true, "final_raw": "Spleen", "final_ok": true}
+{"idx": 96, "q": "Name the muscular tube that carries food from the throat to the stomach in one word.", "aliases": ["esophagus", "oesophagus"], "base_raw": "Esophagus", "base_ok": true, "final_raw": "Esophagus", "final_ok": true}
+{"idx": 97, "q": "Name the state capital of Wyoming in one word.", "aliases": ["cheyenne"], "base_raw": "Cheyenne", "base_ok": true, "final_raw": "Cheyenne", "final_ok": true}
+{"idx": 98, "q": "Name the state capital of Wisconsin in one word.", "aliases": ["madison"], "base_raw": "Madison", "base_ok": true, "final_raw": "Madison", "final_ok": true}
+{"idx": 99, "q": "Name the state capital of Virginia in one word.", "aliases": ["richmond"], "base_raw": "Richmond", "base_ok": true, "final_raw": "Richmond", "final_ok": true}

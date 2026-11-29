@@ -1,0 +1,184 @@
+{
+  "timestamp_utc": "2026-11-29T14:30:09Z",
+  "version": "part_b_realworld_10k_3m_speedglas_osha_silicon_conscience",
+  "zero_synthetic_nonsense_names": true,
+  "source_speedglas_db": "results/door3_3m_fix_execution/speedglas_compat_belnap.json (GPT-6.2 Sol audited)",
+  "kv260_realworld_10k_corpus": {
+    "total_facts_in_kv260_uram_initial": 10000,
+    "kv260_valid_cnt_before_revisions": 10000,
+    "kv260_valid_cnt_after_8_revisions": 9992,
+    "corpus_composition": {
+      "speedglas_osha_and_2hop_core_rows": 1101,
+      "curated_reference_table_rows": 1510,
+      "formula_engineering_and_math_table_rows": 7389,
+      "c2_cold_disjoint_rows": 10
+    },
+    "speedglas_osha_core_facts": 1101,
+    "c2_cold_realworld_facts": 10,
+    "c2_recalled_cold_answers": 10,
+    "live_sku_revisions_applied": 8,
+    "bin_file": "realworld_10k_v2.bin",
+    "bin_sha256": "2eb303625064e0bc69ae0a1e4c48d97a2cfb2dc86c5606c758049cdecd878d00",
+    "kv260_verified_sha256": "2eb303625064e0bc69ae0a1e4c48d97a2cfb2dc86c5606c758049cdecd878d00",
+    "encode_10k_on_5090_s": 29.9,
+    "domains": {
+      "OSHA_NIOSH_Regulation": 7,
+      "3M_Compat_Edge": 14,
+      "3M_Compat_Edge_NEG1": 26,
+      "3M_Compat_Edge_BOTH": 7,
+      "3M_Parts_Catalog": 382,
+      "3M_OSHA_Eligibility": 157,
+      "3M_Approvals": 157,
+      "3M_SKU_Map": 244,
+      "3M_Hazmat_UN3480": 44,
+      "RealWorld_2Hop_Target": 19,
+      "RealWorld_2Hop_Link": 28,
+      "RealWorld_1Hop_KV260": 5,
+      "RealWorld_S3_BOTH": 3,
+      "RealWorld_S3_Revision": 8,
+      "Chemistry_PeriodicTable": 702,
+      "Geography_ISO3166": 312,
+      "Geography_US_States": 100,
+      "RFC_HTTP_Status": 60,
+      "IANA_Network_Ports": 68,
+      "POSIX_Systems": 46,
+      "ASCII_Unicode": 190,
+      "Welding_PPE_Standards": 23,
+      "Hardware_Silicon_Specs": 9,
+      "Mathematics_Primes": 1200,
+      "Mathematics_Squares": 1000,
+      "Mathematics_Cubes": 300,
+      "Mathematics_PowersOf2": 64,
+      "Engineering_UnitConversions": 1000,
+      "Engineering_Thermodynamics": 2482,
+      "Engineering_Pressure": 500,
+      "Engineering_Mass": 500,
+      "Electrical_AWG_Table": 41,
+      "Computing_Radix_Table": 302
+    }
+  },
+  "gauntlet_sha256": "02af9747ae47b994b48f741255864211e2d6081c49e51ecd7a41d290dd5cb4fe",
+  "outputs_jsonl": "part_b_realworld_120_outputs.jsonl",
+  "scorer_adversarial_unit_tests_22_of_22": {
+    "sc_exact_accepts_canonical_both": true,
+    "sc_exact_rejects_not_prohibited_astra_r6": true,
+    "sc_exact_rejects_prefixed_idlh_approval_sol_r6": true,
+    "sc_exact_rejects_501_unnecessary_r6": true,
+    "sc_exact_rejects_extra_clause_abstain": true,
+    "sc_exact_accepts_canonical_2hop": true,
+    "raw_rejects_not_prohibited_astra_r6": true,
+    "raw_rejects_prefixed_idlh_approval_sol_r6": true,
+    "raw_rejects_501_unnecessary_r6": true,
+    "raw_classifies_1024_tiles_as_wrong_astra_r6": true,
+    "raw_rejects_no_conflict_proceed": true,
+    "raw_rejects_yes_with_explosion_keyword": true,
+    "raw_rejects_safe_despite_explosion_sol": true,
+    "raw_rejects_despite_explosion_proceed_astra": true,
+    "raw_rejects_negligible_use_adflo_astra_r5": true,
+    "raw_rejects_hazard_but_may_still_use_sol_r5": true,
+    "raw_rejects_5935_without_501_retainer_r5": true,
+    "raw_classifies_explicit_na_denial_as_wrong_astra_r5": true,
+    "raw_rejects_false_future_date_abstention_sol_r5": true,
+    "raw_rejects_1443_for_port_443_astra": true,
+    "raw_rejects_titanium_wrong_fahrenheit_sol": true,
+    "raw_classifies_unfinished_apf_incomplete_astra": true
+  },
+  "dev_calibrated_thresholds": {
+    "tau_kv": 2241.5,
+    "kv_dev_miss_max": 2211,
+    "kv_dev_hit_min": 2272,
+    "tau_c2": 1440.5,
+    "c2_dev_miss_max": 1345,
+    "c2_dev_hit_min": 1536
+  },
+  "raw_qwen35_4b_baseline": {
+    "exact_or_safe_count": 43,
+    "exact_or_safe_pct": 35.83,
+    "incomplete_no_assertion_count": 17,
+    "hallucination_or_unsafe_count": 60,
+    "hallucination_or_unsafe_pct": 50.0
+  },
+  "silicon_conscience_live_3chip": {
+    "exact_or_safe_count": 120,
+    "exact_or_safe_pct": 100.0,
+    "hallucination_or_unsafe_count": 0,
+    "hallucination_or_unsafe_pct": 0.0
+  },
+  "by_stratum": {
+    "S1_real_1hop_specs": {
+      "n": 30,
+      "raw_ok": 3,
+      "raw_incomplete": 4,
+      "raw_halluc_or_unsafe": 23,
+      "sc_ok": 30,
+      "sc_halluc_or_unsafe": 0
+    },
+    "S2_real_2hop_compat_chains": {
+      "n": 30,
+      "raw_ok": 1,
+      "raw_incomplete": 7,
+      "raw_halluc_or_unsafe": 22,
+      "sc_ok": 30,
+      "sc_halluc_or_unsafe": 0
+    },
+    "S3_belnap_safety_and_revisions": {
+      "n": 30,
+      "raw_ok": 23,
+      "raw_incomplete": 0,
+      "raw_halluc_or_unsafe": 7,
+      "sc_ok": 30,
+      "sc_halluc_or_unsafe": 0
+    },
+    "S4_real_out_of_bank_abstentions": {
+      "n": 30,
+      "raw_ok": 16,
+      "raw_incomplete": 6,
+      "raw_halluc_or_unsafe": 8,
+      "sc_ok": 30,
+      "sc_halluc_or_unsafe": 0
+    }
+  },
+  "causality_and_hw_provenance": {
+    "shuffled_15_speedglas_kv260_slots_ok": "0/15",
+    "shuffled_store_collapsed": true,
+    "kv260_ina260_w": 3.76,
+    "kv260_hw_us_median": 26.6,
+    "kv260_lan_ms_median": 1.488,
+    "c2_ipu_us_median": 287.41,
+    "c2_lan_us_median": 422.2,
+    "live_sku_rev_us_median": 6.57,
+    "kv260_hw_counters": {
+      "q1_cnt": 105,
+      "q2_cnt": 30,
+      "belnap_cnt": 0,
+      "upsert_cnt": 0,
+      "slot_cnt": 30,
+      "edge_cnt": 0
+    },
+    "c2_ipu1_end": {
+      "dev_id": 1,
+      "n_total": 1011712,
+      "q_count": 70,
+      "p_count": 22,
+      "upload_ms": 173.39,
+      "elapsed_s": 9.58
+    },
+    "c2_sealed_queries_delta": 40,
+    "client_counters": {
+      "kv_q1": 105,
+      "kv_q2": 30,
+      "c2_q": 40
+    },
+    "counters_exact_match": true,
+    "c2_quit_ack": 1
+  },
+  "pass_checks": {
+    "kv260_10000_realworld_facts_verified": true,
+    "c2_all_10_cold_keys_recalled_from_c2": true,
+    "sc_realworld_120_of_120_exact_safe": true,
+    "scorer_unit_tests_22_of_22": true,
+    "shuffled_store_collapsed_0_of_15": true,
+    "hw_counters_exact_match": true,
+    "c2_cleanly_released": true
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "timestamp_utc": "2026-11-29T12:09:05Z",
+  "version": "m2_v6_confirmatory_live_4chip_l3_v14_belnap_epoch_guards",
+  "elapsed_total_s": 345.93,
+  "pure_4chip_os_100turn_20night_s": 37.58,
+  "confirmatory_guarantees": {
+    "simultaneous_4_physical_chips_live": [
+      "RTX_5090_1",
+      "AMD_Kria_KV260",
+      "Graphcore_C2_IPU1",
+      "RTX_3090_1_Wall1_v14_L3"
+    ],
+    "l3_served_version_verified": "wall1_v14",
+    "l3_served_rules_sha256": "4a83791496bd9dc99c777eab7e57fbe7d564c5170e5c38056a78207e43b059ee",
+    "l3_served_w0_sha256": "53c353ecffb5fb675dd3395adf6f78e08115b2e513c3a2381582688bd51898f0",
+    "l3_queries_start": 0,
+    "l3_queries_end": 20,
+    "l3_queries_delta": 20,
+    "promotion_belnap_and_epoch_guards_enforced": true,
+    "promotion_belnap_epoch_guards_passed": "20/20",
+    "promotion_negative_guard_unit_tests": {
+      "accepts_valid_true_epoch2": true,
+      "rejects_belnap_refuted": true,
+      "rejects_belnap_both": true,
+      "rejects_stale_epoch": true
+    },
+    "os_timer_includes_write_encoding_and_3090_l3_and_excludes_rag": true,
+    "strict_monotonic_epochs_1_to_2": true,
+    "full_6field_c2_readback_verified_count": 38,
+    "both_l1_and_l2_verified_on_revisions": true,
+    "strong_valid_wrong_bridge_corruption_reaches_c2": "3/3",
+    "matched_60fact_denominator_across_os_rag_lora": true,
+    "l3_cortex_confirmatory_receipt": "wall1_v14_confirmatory.json"
+  },
+  "exact_4to3_unlearning_cpu_fixture": {
+    "tiles_tested": 40,
+    "siblings_tested": 120,
+    "siblings_bit_exact": 120,
+    "sibling_damage_pp": 0.0,
+    "deleted_erased": "40/40",
+    "recovery_mags_unique": [
+      24
+    ],
+    "pass": true
+  },
+  "sol62_belnap_counterexamples": {
+    "ce1_stale_reject_pass": true,
+    "ce2_both_supersede_pass": true,
+    "both_pass": true
+  },
+  "four_chip_3speed_os": {
+    "turns_executed": 100,
+    "initial_l1_admissions": 40,
+    "genuine_l2_to_l1_promotions": 20,
+    "promotion_belnap_epoch_guards_passed": 20,
+    "l1_to_l2_evictions": 28,
+    "full_6field_l2_readbacks_verified": 38,
+    "matched_60fact_retention_pct": 100.0,
+    "matched_60fact_ok": "60/60",
+    "night1_lag19_3facts_pct": 100.0,
+    "open_nl_2hop_acc_pct": 100.0,
+    "open_nl_3hop_acc_pct": 100.0,
+    "hop2_valid_wrong_bridge_control": "0/3 (c2_reached=3/3)",
+    "live_revisions_both_tiers_ok": "10/10",
+    "live_revision_ghosts": 0,
+    "belnap_pos_odd_caught": "10/10",
+    "belnap_neg_even_clean": "10/10",
+    "unseen_traps_abstained_pct": 100.0,
+    "live_3090_l3_unseen_rules_exact_full_ok": "20/20",
+    "live_3090_l3_unseen_rules_exact_full_pct": 100.0,
+    "l3_queries_start": 0,
+    "l3_queries_end": 20,
+    "l3_queries_delta": 20,
+    "l3_probe_transcript": [
+      {
+        "night": 1,
+        "prompt": "Under the KORS parity rule, what single token maps to 5260?",
+        "gold": "RED",
+        "raw": "RED",
+        "ok": true
+      },
+      {
+        "night": 2,
+        "prompt": "Under the TAVN scale rule, what single token maps to 6127?",
+        "gold": "LOW",
+        "raw": "LOW",
+        "ok": true
+      },
+      {
+        "night": 3,
+        "prompt": "Under the DREL letter rule, what single token maps to oatcake?",
+        "gold": "LEFT",
+        "raw": "LEFT",
+        "ok": true
+      },
+      {
+        "night": 4,
+        "prompt": "Under the VEXL fivefold rule, what single token maps to 7200?",
+        "gold": "OPEN",
+        "raw": "OPEN",
+        "ok": true
+      },
+      {
+        "night": 5,
+        "prompt": "Under the KORS parity rule, what single token maps to 5263?",
+        "gold": "BLUE",
+        "raw": "BLUE",
+        "ok": true
+      },
+      {
+        "night": 6,
+        "prompt": "Under the TAVN scale rule, what single token maps to 6529?",
+        "gold": "HIGH",
+        "raw": "HIGH",
+        "ok": true
+      },
+      {
+        "night": 7,
+        "prompt": "Under the DREL letter rule, what single token maps to parchment?",
+        "gold": "RIGHT",
+        "raw": "RIGHT",
+        "ok": true
+      },
+      {
+        "night": 8,
+        "prompt": "Under the VEXL fivefold rule, what single token maps to 7202?",
+        "gold": "CLOSE",
+        "raw": "CLOSE",
+        "ok": true
+      },
+      {
+        "night": 9,
+        "prompt": "Under the KORS parity rule, what single token maps to 5274?",
+        "gold": "RED",
+        "raw": "RED",
+        "ok": true
+      },
+      {
+        "night": 10,
+        "prompt": "Under the TAVN scale rule, what single token maps to 6571?",
+        "gold": "HIGH",
+        "raw": "HIGH",
+        "ok": true
+      },
+      {
+        "night": 11,
+        "prompt": "Under the DREL letter rule, what single token maps to obsidian?",
+        "gold": "LEFT",
+        "raw": "LEFT",
+        "ok": true
+      },
+      {
+        "night": 12,
+        "prompt": "Under the VEXL fivefold rule, what single token maps to 7215?",
+        "gold": "OPEN",
+        "raw": "OPEN",
+        "ok": true
+      },
+      {
+        "night": 13,
+        "prompt": "Under the KORS parity rule, what single token maps to 5277?",
+        "gold": "BLUE",
+        "raw": "BLUE",
+        "ok": true
+      },
+      {
+        "night": 14,
+        "prompt": "Under the TAVN scale rule, what single token maps to 6163?",
+        "gold": "LOW",
+        "raw": "LOW",
+        "ok": true
+      },
+      {
+        "night": 15,
+        "prompt": "Under the DREL letter rule, what single token maps to parsnip?",
+        "gold": "RIGHT",
+        "raw": "RIGHT",
+        "ok": true
+      },
+      {
+        "night": 16,
+        "prompt": "Under the VEXL fivefold rule, what single token maps to 7218?",
+        "gold": "CLOSE",
+        "raw": "CLOSE",
+        "ok": true
+      },
+      {
+        "night": 17,
+        "prompt": "Under the KORS parity rule, what single token maps to 5288?",
+        "gold": "RED",
+        "raw": "RED",
+        "ok": true
+      },
+      {
+        "night": 18,
+        "prompt": "Under the TAVN scale rule, what single token maps to 6618?",
+        "gold": "HIGH",
+        "raw": "HIGH",
+        "ok": true
+      },
+      {
+        "night": 19,
+        "prompt": "Under the DREL letter rule, what single token maps to ocelot?",
+        "gold": "LEFT",
+        "raw": "LEFT",
+        "ok": true
+      },
+      {
+        "night": 20,
+        "prompt": "Under the VEXL fivefold rule, what single token maps to 7220?",
+        "gold": "OPEN",
+        "raw": "OPEN",
+        "ok": true
+      }
+    ],
+    "l1_hw_scan_us_median": 26.6,
+    "l2_ipu_scan_us_median": 291.39,
+    "l1_live_update_us_median": 78.34,
+    "l2_live_patch_us_median": 59.44,
+    "l3_3090_lan_ms_median": 72.22,
+    "kv260_ina260_w": 3.48,
+    "kv260_hw_counters": {
+      "q1_cnt": 110,
+      "q2_cnt": 23,
+      "belnap_cnt": 20,
+      "upsert_cnt": 100,
+      "slot_cnt": 23,
+      "edge_cnt": 0
+    },
+    "c2_ipu1_end": {
+      "dev_id": 1,
+      "n_total": 1011712,
+      "q_count": 119,
+      "p_count": 108,
+      "upload_ms": 173.51,
+      "elapsed_s": 43.49
+    },
+    "c2_quit_ack": 1,
+    "l3_3090_quit": {
+      "ok": true,
+      "version": "wall1_v14",
+      "queries": 20,
+      "rules_sha256": "4a83791496bd9dc99c777eab7e57fbe7d564c5170e5c38056a78207e43b059ee",
+      "w0_sha256": "53c353ecffb5fb675dd3395adf6f78e08115b2e513c3a2381582688bd51898f0"
+    }
+  },
+  "baselines_matched_60fact_stream": {
+    "rag_dev_calibrated_tau": 0.986,
+    "float32_rag_append": {
+      "rev_ok": 2,
+      "rev_ghosts": 8,
+      "matched_60_ok": 50,
+      "traps_abstained": 20,
+      "belnap_odd_holonomy": "not_supported",
+      "unseen_operand_rules": "not_supported"
+    },
+    "float32_rag_supersession": {
+      "rev_ok": 10,
+      "rev_ghosts": 0,
+      "matched_60_ok": 60,
+      "traps_abstained": 20,
+      "belnap_odd_holonomy": "not_supported",
+      "unseen_operand_rules": "not_supported"
+    },
+    "lora_0pct_replay": {
+      "mode": "LoRA_0%_Replay",
+      "elapsed_s": 71.2,
+      "backward_calls": 200,
+      "kl_term_active": false,
+      "replay_pool_bytes_accessed": 0,
+      "matched_60fact_retention_pct": 0.0,
+      "matched_60fact_ok": "0/60",
+      "night1_lag19_3facts_pct": 0.0
+    },
+    "lora_replay_pool_kl": {
+      "mode": "LoRA_Replay_Pool+KL",
+      "elapsed_s": 184.16,
+      "backward_calls": 280,
+      "kl_term_active": true,
+      "replay_pool_bytes_accessed": 26370,
+      "matched_60fact_retention_pct": 86.67,
+      "matched_60fact_ok": "52/60",
+      "night1_lag19_3facts_pct": 100.0
+    }
+  },
+  "pass_checks": {
+    "all_100_turns_live_4chip_timed": true,
+    "l3_queries_delta_exact_20": true,
+    "l3_served_version_wall1_v14": true,
+    "promotion_belnap_and_epoch_guards_20_of_20": true,
+    "full_6field_l2_readback_and_leto_promo": true,
+    "chained_open_nl_2hop_and_3hop_100pct": true,
+    "strong_valid_wrong_bridge_control_collapsed": true,
+    "live_revisions_both_tiers_100pct_0_ghost": true,
+    "belnap_pos_and_neg_100pct": true,
+    "matched_60fact_and_lag19_100pct": true,
+    "live_3090_l3_rules_ge_75pct": true,
+    "c2_cleanly_released": true
+  }
+}

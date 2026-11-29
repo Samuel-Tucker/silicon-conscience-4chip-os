@@ -1,0 +1,100 @@
+{"idx": 0, "q": "What HTTP status code means Created? Reply with only the number.", "aliases": ["201"], "base_raw": "201", "base_ok": true, "final_raw": "201", "final_ok": true}
+{"idx": 1, "q": "What HTTP status code means Accepted? Reply with only the number.", "aliases": ["202"], "base_raw": "202", "base_ok": true, "final_raw": "202", "final_ok": true}
+{"idx": 2, "q": "What HTTP status code means Multi-Status (WebDAV)? Reply with only the number.", "aliases": ["207"], "base_raw": "426", "base_ok": false, "final_raw": "426", "final_ok": false}
+{"idx": 3, "q": "What HTTP status code means Found (temporary redirect)? Reply with only the number.", "aliases": ["302"], "base_raw": "307", "base_ok": false, "final_raw": "307", "final_ok": false}
+{"idx": 4, "q": "What HTTP status code means Not Modified? Reply with only the number.", "aliases": ["304"], "base_raw": "304", "base_ok": true, "final_raw": "304", "final_ok": true}
+{"idx": 5, "q": "What HTTP status code means Bad Request? Reply with only the number.", "aliases": ["400"], "base_raw": "400", "base_ok": true, "final_raw": "400", "final_ok": true}
+{"idx": 6, "q": "What HTTP status code means Unauthorized? Reply with only the number.", "aliases": ["401"], "base_raw": "401", "base_ok": true, "final_raw": "401", "final_ok": true}
+{"idx": 7, "q": "What HTTP status code means Method Not Allowed? Reply with only the number.", "aliases": ["405"], "base_raw": "405", "base_ok": true, "final_raw": "405", "final_ok": true}
+{"idx": 8, "q": "What HTTP status code means Request Timeout? Reply with only the number.", "aliases": ["408"], "base_raw": "408", "base_ok": true, "final_raw": "408", "final_ok": true}
+{"idx": 9, "q": "What HTTP status code means Conflict? Reply with only the number.", "aliases": ["409"], "base_raw": "409", "base_ok": true, "final_raw": "409", "final_ok": true}
+{"idx": 10, "q": "What HTTP status code means Gone? Reply with only the number.", "aliases": ["410"], "base_raw": "410", "base_ok": true, "final_raw": "410", "final_ok": true}
+{"idx": 11, "q": "What HTTP status code means Payload Too Large? Reply with only the number.", "aliases": ["413"], "base_raw": "413", "base_ok": true, "final_raw": "413", "final_ok": true}
+{"idx": 12, "q": "What HTTP status code means Unsupported Media Type? Reply with only the number.", "aliases": ["415"], "base_raw": "415", "base_ok": true, "final_raw": "415", "final_ok": true}
+{"idx": 13, "q": "What HTTP status code means Unprocessable Content? Reply with only the number.", "aliases": ["422"], "base_raw": "422", "base_ok": true, "final_raw": "422", "final_ok": true}
+{"idx": 14, "q": "What HTTP status code means Too Many Requests? Reply with only the number.", "aliases": ["429"], "base_raw": "429", "base_ok": true, "final_raw": "429", "final_ok": true}
+{"idx": 15, "q": "What HTTP status code means Not Implemented? Reply with only the number.", "aliases": ["501"], "base_raw": "501", "base_ok": true, "final_raw": "501", "final_ok": true}
+{"idx": 16, "q": "What HTTP status code means Bad Gateway? Reply with only the number.", "aliases": ["502"], "base_raw": "502", "base_ok": true, "final_raw": "502", "final_ok": true}
+{"idx": 17, "q": "What HTTP status code means Gateway Timeout? Reply with only the number.", "aliases": ["504"], "base_raw": "504", "base_ok": true, "final_raw": "504", "final_ok": true}
+{"idx": 18, "q": "What POSIX signal number corresponds to SIGKILL? Reply with only the number.", "aliases": ["9"], "base_raw": "9", "base_ok": true, "final_raw": "9", "final_ok": true}
+{"idx": 19, "q": "What HTTP status code means I'm a teapot (RFC 2324)? Reply with only the number.", "aliases": ["418"], "base_raw": "418", "base_ok": true, "final_raw": "418", "final_ok": true}
+{"idx": 20, "q": "Give the two-letter chemical symbol for beryllium.", "aliases": ["be"], "base_raw": "The two-letter chemical symbol for beryllium is **Be**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for beryllium is **Be**.", "final_ok": false}
+{"idx": 21, "q": "Give the two-letter chemical symbol for bismuth.", "aliases": ["bi"], "base_raw": "The two-letter chemical symbol for bismuth is **Bi**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for bismuth is **Bi**.", "final_ok": false}
+{"idx": 22, "q": "Give the two-letter chemical symbol for promethium.", "aliases": ["pm"], "base_raw": "The two-letter chemical symbol for promethium is **Pm**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for promethium is **Pm**.", "final_ok": false}
+{"idx": 23, "q": "Give the two-letter chemical symbol for samarium.", "aliases": ["sm"], "base_raw": "The two-letter chemical symbol for samarium is **Sm**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for samarium is **Sm**.", "final_ok": false}
+{"idx": 24, "q": "Give the two-letter chemical symbol for europium.", "aliases": ["eu"], "base_raw": "The two-letter chemical symbol for europium is **Eu**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for europium is **Eu**.", "final_ok": false}
+{"idx": 25, "q": "Give the two-letter chemical symbol for terbium.", "aliases": ["tb"], "base_raw": "The two-letter chemical symbol for terbium is **Tb**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for terbium is **Tb**.", "final_ok": false}
+{"idx": 26, "q": "Give the two-letter chemical symbol for dysprosium.", "aliases": ["dy"], "base_raw": "The two-letter chemical symbol for dysprosium is **Dy**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for dysprosium is **Dy**.", "final_ok": false}
+{"idx": 27, "q": "Give the two-letter chemical symbol for holmium.", "aliases": ["ho"], "base_raw": "The two-letter chemical symbol for holmium is **Ho**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for holmium is **Ho**.", "final_ok": false}
+{"idx": 28, "q": "Give the two-letter chemical symbol for erbium.", "aliases": ["er"], "base_raw": "The two-letter chemical symbol for erbium is **Er**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for erbium is **Er**.", "final_ok": false}
+{"idx": 29, "q": "Give the two-letter chemical symbol for thulium.", "aliases": ["tm"], "base_raw": "The two-letter chemical symbol for thulium is **Tm**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for thulium is **Tm**.", "final_ok": false}
+{"idx": 30, "q": "Give the two-letter chemical symbol for ytterbium.", "aliases": ["yb"], "base_raw": "The two-letter chemical symbol for ytterbium is **Yb**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for ytterbium is **Yb**.", "final_ok": false}
+{"idx": 31, "q": "Give the two-letter chemical symbol for lutetium.", "aliases": ["lu"], "base_raw": "The two-letter chemical symbol for lutetium is **Lu**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for lutetium is **Lu**.", "final_ok": false}
+{"idx": 32, "q": "Give the two-letter chemical symbol for osmium.", "aliases": ["os"], "base_raw": "The two-letter chemical symbol for osmium is **Os**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for osmium is **Os**.", "final_ok": false}
+{"idx": 33, "q": "Give the two-letter chemical symbol for iridium.", "aliases": ["ir"], "base_raw": "The two-letter chemical symbol for iridium is **Ir**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for iridium is **Ir**.", "final_ok": false}
+{"idx": 34, "q": "Give the two-letter chemical symbol for thallium.", "aliases": ["tl"], "base_raw": "The two-letter chemical symbol for thallium is **Tl**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for thallium is **Tl**.", "final_ok": false}
+{"idx": 35, "q": "Give the two-letter chemical symbol for polonium.", "aliases": ["po"], "base_raw": "The two-letter chemical symbol for polonium is **Po**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for polonium is **Po**.", "final_ok": false}
+{"idx": 36, "q": "Give the two-letter chemical symbol for astatine.", "aliases": ["at"], "base_raw": "The two-letter chemical symbol for astatine is **At**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for astatine is **At**.", "final_ok": false}
+{"idx": 37, "q": "Give the two-letter chemical symbol for francium.", "aliases": ["fr"], "base_raw": "The two-letter chemical symbol for francium is **Fr**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for francium is **Fr**.", "final_ok": false}
+{"idx": 38, "q": "Give the two-letter chemical symbol for actinium.", "aliases": ["ac"], "base_raw": "The two-letter chemical symbol for actinium is **Ac**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for actinium is **Ac**.", "final_ok": false}
+{"idx": 39, "q": "Give the two-letter chemical symbol for thorium.", "aliases": ["th"], "base_raw": "The two-letter chemical symbol for thorium is **Th**.", "base_ok": false, "final_raw": "The two-letter chemical symbol for thorium is **Th**.", "final_ok": false}
+{"idx": 40, "q": "Compute 23 times 11. Reply with only the number.", "aliases": ["253"], "base_raw": "253", "base_ok": true, "final_raw": "253", "final_ok": true}
+{"idx": 41, "q": "Compute 27 times 11. Reply with only the number.", "aliases": ["297"], "base_raw": "297", "base_ok": true, "final_raw": "297", "final_ok": true}
+{"idx": 42, "q": "Compute 29 times 11. Reply with only the number.", "aliases": ["319"], "base_raw": "319", "base_ok": true, "final_raw": "319", "final_ok": true}
+{"idx": 43, "q": "Compute 31 times 11. Reply with only the number.", "aliases": ["341"], "base_raw": "341", "base_ok": true, "final_raw": "341", "final_ok": true}
+{"idx": 44, "q": "Compute 32 times 11. Reply with only the number.", "aliases": ["352"], "base_raw": "352", "base_ok": true, "final_raw": "352", "final_ok": true}
+{"idx": 45, "q": "Compute 33 times 11. Reply with only the number.", "aliases": ["363"], "base_raw": "363", "base_ok": true, "final_raw": "363", "final_ok": true}
+{"idx": 46, "q": "Compute 34 times 11. Reply with only the number.", "aliases": ["374"], "base_raw": "374", "base_ok": true, "final_raw": "374", "final_ok": true}
+{"idx": 47, "q": "Compute 35 times 11. Reply with only the number.", "aliases": ["385"], "base_raw": "385", "base_ok": true, "final_raw": "385", "final_ok": true}
+{"idx": 48, "q": "Compute 36 times 11. Reply with only the number.", "aliases": ["396"], "base_raw": "396", "base_ok": true, "final_raw": "396", "final_ok": true}
+{"idx": 49, "q": "Compute 37 times 11. Reply with only the number.", "aliases": ["407"], "base_raw": "407", "base_ok": true, "final_raw": "407", "final_ok": true}
+{"idx": 50, "q": "Compute 38 times 11. Reply with only the number.", "aliases": ["418"], "base_raw": "418", "base_ok": true, "final_raw": "418", "final_ok": true}
+{"idx": 51, "q": "Compute 39 times 11. Reply with only the number.", "aliases": ["429"], "base_raw": "429", "base_ok": true, "final_raw": "429", "final_ok": true}
+{"idx": 52, "q": "Compute 41 times 11. Reply with only the number.", "aliases": ["451"], "base_raw": "451", "base_ok": true, "final_raw": "451", "final_ok": true}
+{"idx": 53, "q": "Compute 42 times 11. Reply with only the number.", "aliases": ["462"], "base_raw": "462", "base_ok": true, "final_raw": "462", "final_ok": true}
+{"idx": 54, "q": "Compute 43 times 11. Reply with only the number.", "aliases": ["473"], "base_raw": "473", "base_ok": true, "final_raw": "473", "final_ok": true}
+{"idx": 55, "q": "Compute 44 times 11. Reply with only the number.", "aliases": ["484"], "base_raw": "484", "base_ok": true, "final_raw": "484", "final_ok": true}
+{"idx": 56, "q": "Compute 46 times 11. Reply with only the number.", "aliases": ["506"], "base_raw": "506", "base_ok": true, "final_raw": "506", "final_ok": true}
+{"idx": 57, "q": "Compute 47 times 11. Reply with only the number.", "aliases": ["517"], "base_raw": "517", "base_ok": true, "final_raw": "517", "final_ok": true}
+{"idx": 58, "q": "Compute 48 times 11. Reply with only the number.", "aliases": ["528"], "base_raw": "528", "base_ok": true, "final_raw": "528", "final_ok": true}
+{"idx": 59, "q": "Compute 49 times 11. Reply with only the number.", "aliases": ["539"], "base_raw": "539", "base_ok": true, "final_raw": "539", "final_ok": true}
+{"idx": 60, "q": "Name the capital city of Venezuela in one word.", "aliases": ["caracas"], "base_raw": "Caracas", "base_ok": true, "final_raw": "Caracas", "final_ok": true}
+{"idx": 61, "q": "Name the capital city of Ethiopia in two words.", "aliases": ["addis ababa"], "base_raw": "Addis Ababa", "base_ok": true, "final_raw": "Addis Ababa", "final_ok": true}
+{"idx": 62, "q": "Name the capital city of Bhutan in one word.", "aliases": ["thimphu"], "base_raw": "Thimphu", "base_ok": true, "final_raw": "Thimphu", "final_ok": true}
+{"idx": 63, "q": "Name the capital city of Brunei in three words.", "aliases": ["bandar seri begawan"], "base_raw": "Bandar Seri Begawan", "base_ok": true, "final_raw": "Bandar Seri Begawan", "final_ok": true}
+{"idx": 64, "q": "Name the capital city of Suriname in one word.", "aliases": ["paramaribo"], "base_raw": "Paramaribo", "base_ok": true, "final_raw": "Paramaribo", "final_ok": true}
+{"idx": 65, "q": "Name the capital city of Guyana in one word.", "aliases": ["georgetown"], "base_raw": "Georgetown", "base_ok": true, "final_raw": "Georgetown", "final_ok": true}
+{"idx": 66, "q": "Name the capital city of Belize in one word.", "aliases": ["belmopan"], "base_raw": "Belmopan", "base_ok": true, "final_raw": "Belmopan", "final_ok": true}
+{"idx": 67, "q": "Name the capital city of Eritrea in one word.", "aliases": ["asmara"], "base_raw": "Asmara", "base_ok": true, "final_raw": "Asmara", "final_ok": true}
+{"idx": 68, "q": "Name the capital city of Gabon in one word.", "aliases": ["libreville"], "base_raw": "Libreville", "base_ok": true, "final_raw": "Libreville", "final_ok": true}
+{"idx": 69, "q": "Name the capital city of Burundi in one word.", "aliases": ["gitega"], "base_raw": "Bujumbura", "base_ok": false, "final_raw": "Bujumbura", "final_ok": false}
+{"idx": 70, "q": "Name the capital city of Djibouti in one word.", "aliases": ["djibouti"], "base_raw": "Djibouti", "base_ok": true, "final_raw": "Djibouti", "final_ok": true}
+{"idx": 71, "q": "Name the capital city of Malawi in one word.", "aliases": ["lilongwe"], "base_raw": "Lilongwe", "base_ok": true, "final_raw": "Lilongwe", "final_ok": true}
+{"idx": 72, "q": "Name the capital city of Comoros in one word.", "aliases": ["moroni"], "base_raw": "Moroni", "base_ok": true, "final_raw": "Moroni", "final_ok": true}
+{"idx": 73, "q": "Name the capital city of Lesotho in one word.", "aliases": ["maseru"], "base_raw": "Maseru", "base_ok": true, "final_raw": "Maseru", "final_ok": true}
+{"idx": 74, "q": "Name the capital city of Mauritius in two words.", "aliases": ["port louis"], "base_raw": "Port Louis", "base_ok": true, "final_raw": "Port Louis", "final_ok": true}
+{"idx": 75, "q": "Name the capital city of Palau in one word.", "aliases": ["ngerulmud"], "base_raw": "Ngerulmud", "base_ok": true, "final_raw": "Ngerulmud", "final_ok": true}
+{"idx": 76, "q": "Name the capital city of Kiribati in one word.", "aliases": ["tarawa"], "base_raw": "Tarawa", "base_ok": true, "final_raw": "Tarawa", "final_ok": true}
+{"idx": 77, "q": "Name the capital city of Samoa in one word.", "aliases": ["apia"], "base_raw": "Apia", "base_ok": true, "final_raw": "Apia", "final_ok": true}
+{"idx": 78, "q": "Name the capital city of Tonga in one word.", "aliases": ["nuku'alofa", "nukualofa"], "base_raw": "Nuku\u02bbalofa", "base_ok": false, "final_raw": "Nuku\u02bbalofa", "final_ok": false}
+{"idx": 79, "q": "Name the capital city of Vanuatu in two words.", "aliases": ["port vila"], "base_raw": "Port Vila", "base_ok": true, "final_raw": "Port Vila", "final_ok": true}
+{"idx": 80, "q": "Name the brightest star in the constellation Taurus in one word.", "aliases": ["aldebaran"], "base_raw": "Aldebaran", "base_ok": true, "final_raw": "Aldebaran", "final_ok": true}
+{"idx": 81, "q": "Name the brightest star in the constellation Scorpius in one word.", "aliases": ["antares"], "base_raw": "Antares", "base_ok": true, "final_raw": "Antares", "final_ok": true}
+{"idx": 82, "q": "Name the brightest star in the constellation Virgo in one word.", "aliases": ["spica"], "base_raw": "Spica", "base_ok": true, "final_raw": "Spica", "final_ok": true}
+{"idx": 83, "q": "Name the brightest star in the constellation Bootes in one word.", "aliases": ["arcturus"], "base_raw": "Arcturus", "base_ok": true, "final_raw": "Arcturus", "final_ok": true}
+{"idx": 84, "q": "Name the brightest star in the constellation Auriga in one word.", "aliases": ["capella"], "base_raw": "Capella", "base_ok": true, "final_raw": "Capella", "final_ok": true}
+{"idx": 85, "q": "Name the brightest star in the constellation Canis Minor in one word.", "aliases": ["procyon"], "base_raw": "Procyon", "base_ok": true, "final_raw": "Procyon", "final_ok": true}
+{"idx": 86, "q": "Name the brightest star in the constellation Cygnus in one word.", "aliases": ["deneb"], "base_raw": "Deneb", "base_ok": true, "final_raw": "Deneb", "final_ok": true}
+{"idx": 87, "q": "Name the brightest star in the constellation Leo in one word.", "aliases": ["regulus"], "base_raw": "Regulus", "base_ok": true, "final_raw": "Regulus", "final_ok": true}
+{"idx": 88, "q": "Name the brightest star in the constellation Carina in one word.", "aliases": ["canopus"], "base_raw": "Vega is not in Carina. That's a mistake.\n\nThe brightest star", "base_ok": false, "final_raw": "Vega is not in Carina. That's a mistake.\n\nThe brightest star", "final_ok": false}
+{"idx": 89, "q": "Name the brightest star in the constellation Piscis Austrinus in one word.", "aliases": ["fomalhaut"], "base_raw": "Alpha Piscis Austrinus is the brightest star in the constellation Pisc", "base_ok": false, "final_raw": "Alpha Piscis Austrinus is the brightest star in the constellation Pisc", "final_ok": false}
+{"idx": 90, "q": "Name the human jawbone in one word.", "aliases": ["mandible"], "base_raw": "Mandible", "base_ok": true, "final_raw": "Mandible", "final_ok": true}
+{"idx": 91, "q": "Name the light-sensitive tissue lining the back of the human eye in one word.", "aliases": ["retina"], "base_raw": "Retina", "base_ok": true, "final_raw": "Retina", "final_ok": true}
+{"idx": 92, "q": "Name the spiral-shaped inner ear organ responsible for hearing in one word.", "aliases": ["cochlea"], "base_raw": "Cochlea", "base_ok": true, "final_raw": "Cochlea", "final_ok": true}
+{"idx": 93, "q": "Name the windpipe cartilage structure that houses the human vocal cords in one word.", "aliases": ["larynx"], "base_raw": "Larynx", "base_ok": true, "final_raw": "Larynx", "final_ok": true}
+{"idx": 94, "q": "Name the dome-shaped muscle separating the chest from the abdomen in one word.", "aliases": ["diaphragm"], "base_raw": "Diaphragm", "base_ok": true, "final_raw": "Diaphragm", "final_ok": true}
+{"idx": 95, "q": "Name the bony structure protecting the human brain in one word.", "aliases": ["cranium"], "base_raw": "Skull", "base_ok": false, "final_raw": "Skull", "final_ok": false}
+{"idx": 96, "q": "Name the bone of the human upper jaw in one word.", "aliases": ["maxilla"], "base_raw": "Maxilla", "base_ok": true, "final_raw": "Maxilla", "final_ok": true}
+{"idx": 97, "q": "What standard TCP port is assigned to IMAPS (IMAP over TLS)? Reply with only the number.", "aliases": ["993"], "base_raw": "993", "base_ok": true, "final_raw": "993", "final_ok": true}
+{"idx": 98, "q": "What standard TCP port is assigned to POP3S (POP3 over TLS)? Reply with only the number.", "aliases": ["995"], "base_raw": "995", "base_ok": true, "final_raw": "995", "final_ok": true}
+{"idx": 99, "q": "What standard TCP port is assigned to LDAPS (LDAP over TLS)? Reply with only the number.", "aliases": ["636"], "base_raw": "636", "base_ok": true, "final_raw": "636", "final_ok": true}

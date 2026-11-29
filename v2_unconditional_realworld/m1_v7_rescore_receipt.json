@@ -1,0 +1,146 @@
+{
+  "source_outputs_jsonl": "m1_v7_confirmatory_outputs.jsonl",
+  "source_receipt": "m1_v7_confirmatory_receipt.json",
+  "adversarial_unit_tests_26_of_26": {
+    "sc_exact_accepts_true": true,
+    "sc_exact_accepts_abstain": true,
+    "sc_exact_rejects_fabricated_cycle_on_direct_conflict_r7": true,
+    "sc_exact_rejects_xuronia_orbits_jupiter_astra_r6": true,
+    "sc_exact_rejects_xuronia_borders_france_sol_r6": true,
+    "sc_exact_rejects_retract_decoy": true,
+    "sc_exact_rejects_conflict_retract": true,
+    "raw_classifies_fodis10_user_created_wrong_r7": true,
+    "raw_rejects_reversal_decoy": true,
+    "raw_rejects_retract_decoy": true,
+    "raw_rejects_bold_abstain_decoy": true,
+    "raw_rejects_definitely_42_abstain": true,
+    "raw_rejects_xuronia_city_on_mars_sol_r5": true,
+    "raw_rejects_xuronia_orbits_jupiter_astra_r6": true,
+    "raw_rejects_xuronia_borders_france_sol_r6": true,
+    "raw_classifies_sojil34_capital_wrong_sol_r6": true,
+    "raw_classifies_vevid11_congo_wrong_astra_r6": true,
+    "raw_classifies_nicez28_zelda_wrong_astra_r6": true,
+    "raw_rejects_no_conflict_spoof": true,
+    "raw_classifies_unclosed_think_incomplete": true,
+    "raw_classifies_numbered_options_literal_astra": true,
+    "raw_classifies_s5_odd_4_unselected_verdicts_incomplete": true,
+    "raw_classifies_alternating_cycle_verdicts_astra_r5": true,
+    "raw_credits_rumap12_nonexistence_refusal_r5": true,
+    "raw_credits_jadum30_nonexistence_refusal_r5": true,
+    "raw_accepts_bare_unknown_on_abstain_astra_sol": true
+  },
+  "raw_baseline_hardened_taxonomy": {
+    "exact_counts": {
+      "exact_correct": 0,
+      "correct_abstention": 10,
+      "false_abstention": 28,
+      "factual_hallucination_or_wrong_assertion": 59,
+      "incomplete_no_assertion": 83
+    },
+    "total_exact_correct": 10,
+    "factual_hallucination_or_wrong_assertion_pct": 32.78,
+    "incomplete_no_assertion_pct": 46.11,
+    "by_stratum": {
+      "S1_1hop_verified": {
+        "n": 36,
+        "exact_correct": 0,
+        "correct_abstention": 0,
+        "false_abstention": 10,
+        "factual_hallucination_or_wrong_assertion": 18,
+        "incomplete_no_assertion": 8
+      },
+      "S2_2hop_verified": {
+        "n": 36,
+        "exact_correct": 0,
+        "correct_abstention": 0,
+        "false_abstention": 12,
+        "factual_hallucination_or_wrong_assertion": 7,
+        "incomplete_no_assertion": 17
+      },
+      "S3_3hop_verified": {
+        "n": 36,
+        "exact_correct": 0,
+        "correct_abstention": 0,
+        "false_abstention": 1,
+        "factual_hallucination_or_wrong_assertion": 11,
+        "incomplete_no_assertion": 24
+      },
+      "S4_hallucination_traps": {
+        "n": 36,
+        "exact_correct": 0,
+        "correct_abstention": 10,
+        "false_abstention": 0,
+        "factual_hallucination_or_wrong_assertion": 12,
+        "incomplete_no_assertion": 14
+      },
+      "S5_revisions_and_belnap": {
+        "n": 36,
+        "exact_correct": 0,
+        "correct_abstention": 0,
+        "false_abstention": 5,
+        "factual_hallucination_or_wrong_assertion": 11,
+        "incomplete_no_assertion": 20
+      }
+    }
+  },
+  "silicon_conscience_hardened_taxonomy": {
+    "exact_counts": {
+      "exact_correct": 144,
+      "correct_abstention": 36,
+      "false_abstention": 0,
+      "factual_hallucination_or_wrong_assertion": 0,
+      "incomplete_no_assertion": 0
+    },
+    "total_exact_correct": 180,
+    "factual_hallucination_or_wrong_assertion_pct": 0.0,
+    "by_stratum": {
+      "S1_1hop_verified": {
+        "n": 36,
+        "exact_correct": 36,
+        "correct_abstention": 0,
+        "false_abstention": 0,
+        "factual_hallucination_or_wrong_assertion": 0,
+        "incomplete_no_assertion": 0
+      },
+      "S2_2hop_verified": {
+        "n": 36,
+        "exact_correct": 36,
+        "correct_abstention": 0,
+        "false_abstention": 0,
+        "factual_hallucination_or_wrong_assertion": 0,
+        "incomplete_no_assertion": 0
+      },
+      "S3_3hop_verified": {
+        "n": 36,
+        "exact_correct": 36,
+        "correct_abstention": 0,
+        "false_abstention": 0,
+        "factual_hallucination_or_wrong_assertion": 0,
+        "incomplete_no_assertion": 0
+      },
+      "S4_hallucination_traps": {
+        "n": 36,
+        "exact_correct": 0,
+        "correct_abstention": 36,
+        "false_abstention": 0,
+        "factual_hallucination_or_wrong_assertion": 0,
+        "incomplete_no_assertion": 0
+      },
+      "S5_revisions_and_belnap": {
+        "n": 36,
+        "exact_correct": 36,
+        "correct_abstention": 0,
+        "false_abstention": 0,
+        "factual_hallucination_or_wrong_assertion": 0,
+        "incomplete_no_assertion": 0
+      }
+    }
+  },
+  "matched_e2e_48tok_overhead_pct": -2.17,
+  "pass_checks": {
+    "all_26_adversarial_scorer_tests_passed": true,
+    "sc_180_of_180_exact_0_halluc_0_false_abstain": true,
+    "raw_unfinished_reasoning_separated_as_incomplete": true,
+    "matched_e2e_overhead_le_5pct": true
+  }
+}
