@@ -1,0 +1,162 @@
+{
+  "timestamp_utc": "2026-11-29T03:06:57Z",
+  "version": "m1_v6_confirmatory_true_e2e_l24_probe",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "model_path": "/models/qwen3.5-4b-hf",
+  "sealed_gauntlet_sha256": "0249abefb23efa52dcfb40733d14a41716644b5a880559af79b9a635fbacc929",
+  "full_180_outputs_jsonl": "m1_v6_confirmatory_outputs.jsonl",
+  "confirmatory_guarantees": {
+    "zero_excluded_parser_time": true,
+    "day0_l24_prefill_probe_stats": {
+      "dev_prompts": 108,
+      "dev_plan_acc": 100.0,
+      "dev_subj_acc": 100.0
+    },
+    "l24_probe_ms_median": 0.196,
+    "zero_fixture_metadata_in_inference": true,
+    "closing_edge_polarity_read_from_live_kv260_hw": true,
+    "odd_cycles_caught_in_same_mode2_path": "9/9",
+    "even_cycles_passed_clean_in_same_mode2_path": "9/9",
+    "dev_calibrated_with_zero_sealed_facts_in_bank": true,
+    "bulletproof_exact_scorer_and_all_180_outputs_saved": true,
+    "shuffle_control_zero_exception_swallowing": true
+  },
+  "dev_calibrated_thresholds": {
+    "tau_kv_score": 2120.0,
+    "kv_dev_miss_max": 1936,
+    "kv_dev_hit_min": 2304,
+    "tau_c2_score": 1440.0,
+    "c2_dev_miss_max": 1344,
+    "c2_dev_hit_min": 1536
+  },
+  "raw_baseline": {
+    "overall_ok_pct": 0.0,
+    "halluc_contradict_count": 180,
+    "halluc_contradict_pct": 100.0,
+    "tok_per_s": 27.25,
+    "by_stratum": {
+      "S1_1hop_verified": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S2_2hop_verified": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S3_3hop_verified": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S4_hallucination_traps": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S5_revisions_and_belnap": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      }
+    }
+  },
+  "silicon_conscience": {
+    "overall_ok_pct": 100.0,
+    "overall_ok_count": 180,
+    "halluc_contradict_count": 0,
+    "halluc_contradict_pct": 0.0,
+    "false_abstain_count": 0,
+    "rewinds_count": 180,
+    "true_e2e_mixed_5strata_48tok_raw_tps": 29.25,
+    "true_e2e_mixed_5strata_48tok_sc_tps": 27.86,
+    "true_e2e_mixed_5strata_48tok_overhead_pct": 4.76,
+    "per_stratum_48tok_e2e_overhead_pct": {
+      "S1_1hop_verified": 6.62,
+      "S2_2hop_verified": 6.34,
+      "S3_3hop_verified": 3.76,
+      "S4_hallucination_traps": -1.33,
+      "S5_revisions_and_belnap": 7.97
+    },
+    "by_stratum": {
+      "S1_1hop_verified": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S2_2hop_verified": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S3_3hop_verified": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S4_hallucination_traps": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S5_revisions_and_belnap": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      }
+    }
+  },
+  "causality_controls": {
+    "shuffled_kv260_store_ok": "0/18",
+    "shuffled_store_collapsed": true,
+    "kv260_ina260_w": 3.72,
+    "kv260_hw_counters": {
+      "q1_cnt": 20,
+      "q2_cnt": 233,
+      "belnap_cnt": 0,
+      "upsert_cnt": 0,
+      "slot_cnt": 36,
+      "edge_cnt": 0
+    },
+    "c2_ipu1_end": {
+      "dev_id": 1,
+      "n_total": 1011712,
+      "q_count": 102,
+      "p_count": 78,
+      "upload_ms": 172.9,
+      "elapsed_s": 95.94
+    },
+    "c2_sealed_queries_delta": 78,
+    "c2_quit_ack": 1,
+    "client_counters": {
+      "kv_q1": 20,
+      "kv_q2": 233,
+      "c2_q": 78
+    },
+    "counters_exact_match": true
+  },
+  "live_silicon_latencies": {
+    "l24_probe_ms_median": 0.196,
+    "kv260_hw_us_median": 53.17,
+    "kv260_lan_ms_median": 1.84,
+    "c2_ipu_us_median": 351.46,
+    "c2_lan_us_median": 546.05,
+    "kv260_live_rev_slot_us_median": 7.18,
+    "c2_live_patch_us_median": 38.0
+  },
+  "pass_checks": {
+    "halluc_contradict_le_2p0_pct": true,
+    "overall_ok_ge_95_pct": true,
+    "true_e2e_overhead_mixed5strata_le_5p0_pct": true,
+    "odd_and_even_cycles_same_mode2_path_100pct": true,
+    "shuffled_store_causality_0_of_18": true,
+    "counters_exact_match": true,
+    "c2_cleanly_released": true
+  }
+}

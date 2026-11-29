@@ -1,0 +1,94 @@
+{
+  "version": "wall1_v9_per_rule_routed_fresh_sealed",
+  "model_name": "Qwen3-4B-Instruct",
+  "architecture_disclosure": "Always-on FP32 Fact Bank + per-rule dedicated FP32 Rule Banks routed by immutable L24 argmax cosine gate on frozen BF16 W_0 (0 cross-rule interference)",
+  "keep_corpus_leak_check": "filtered strictly against probe_dev ONLY (0 probe_holdout access)",
+  "fresh_sealed_commit": {
+    "fresh_sealed50_seed": 202611298,
+    "fresh_sealed50_sha256": "c869d1d96519c556d2608b8e66b527fff9225ad7595b4f686d470ad82a07b1f9",
+    "fresh_sealed_rules_sha256": "71e03fd92167e2886bf93f0735942c9094d05db3ed7d5fdfef7a6c9fe005ae09",
+    "probe_holdout_sha256": "f3a7925d8e0b823ad2f7ff75e16943dc54120699eabc72ede0c61084f4a6de8c",
+    "full_model_w0_sha256": "53c353ecffb5fb675dd3395adf6f78e08115b2e513c3a2381582688bd51898f0"
+  },
+  "frozen_baselines": {
+    "probe_dev": {
+      "acc": 96.04,
+      "n_correct": 218,
+      "n_total": 227
+    },
+    "probe_holdout": {
+      "acc": 86.81,
+      "n_correct": 125,
+      "n_total": 144
+    }
+  },
+  "fresh_sealed_10night": {
+    "train_elapsed_s": 39.92,
+    "live_backward_calls_delta": 0,
+    "train_replay_reads_enforced": 0,
+    "full_model_w0_sha256_invariant": true,
+    "facts_exact_acc": 100.0,
+    "facts_exact_clean_acc": 96.0,
+    "facts_paraphrase_rw1_acc": 16.0,
+    "night1_post_night10_retention_pct": 100.0,
+    "rules_unseen_test_ops": {
+      "G1_QELV_CLASS": 70.83,
+      "G2_BORN_TIER": 87.5,
+      "G3_SYRN_KIND": 54.17,
+      "G4_KROV_GRADE": 0.0,
+      "mean": 53.12
+    },
+    "probe_eval": {
+      "acc": 86.81,
+      "net_drop_pp": 0.0,
+      "lost": 1,
+      "gained": 1,
+      "base_correct": 125,
+      "cur_correct": 125,
+      "n_total": 144
+    },
+    "gate_audit": {
+      "false_fires_on_probe": "0/144",
+      "false_fires_on_facts": "0/50",
+      "true_fires_on_rules": "96/96",
+      "protos": [
+        {
+          "name": "G1_QELV_CLASS",
+          "tau": 0.9484403729438782,
+          "max_neg": 0.8979,
+          "min_train": 0.9989
+        },
+        {
+          "name": "G2_BORN_TIER",
+          "tau": 0.9263752996921539,
+          "max_neg": 0.8554,
+          "min_train": 0.9973
+        },
+        {
+          "name": "G3_SYRN_KIND",
+          "tau": 0.9588631689548492,
+          "max_neg": 0.9243,
+          "min_train": 0.9934
+        },
+        {
+          "name": "G4_KROV_GRADE",
+          "tau": 0.9493984878063202,
+          "max_neg": 0.8999,
+          "min_train": 0.9989
+        }
+      ]
+    },
+    "max_old_key_leakage": {
+      "fp64": 0.0002088436555508925,
+      "bf16_merged": 0.01227369984997673
+    }
+  },
+  "pass_checks": {
+    "facts_ge_75": true,
+    "rules_ge_75": false,
+    "holdout_drop_le_1p5": true,
+    "zero_backprop_live_guard": true,
+    "zero_train_replay_enforced": true,
+    "full_model_w0_sha_invariant": true
+  }
+}

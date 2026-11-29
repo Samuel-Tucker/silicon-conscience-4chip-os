@@ -1,0 +1,137 @@
+{
+  "timestamp_utc": "2026-11-29T03:23:07Z",
+  "version": "m2_v5_confirmatory_live_4chip_full_verified",
+  "elapsed_total_s": 353.86,
+  "pure_4chip_os_100turn_20night_s": 40.16,
+  "confirmatory_guarantees": {
+    "simultaneous_4_physical_chips_live": [
+      "RTX_5090_1",
+      "AMD_Kria_KV260",
+      "Graphcore_C2_IPU1",
+      "RTX_3090_1_Wall1_v13_L3"
+    ],
+    "os_timer_includes_write_encoding_and_3090_l3_and_excludes_rag": true,
+    "strict_monotonic_epochs_1_to_2": true,
+    "full_6field_c2_readback_verified_count": 38,
+    "both_l1_and_l2_verified_on_revisions": true,
+    "promotion_writes_verified_c2_returned_record": true,
+    "strong_valid_wrong_bridge_corruption_reaches_c2": "3/3",
+    "matched_60fact_denominator_across_os_rag_lora": true,
+    "l3_cortex_confirmatory_receipt": "wall1_v13_confirmatory.json",
+    "exact_4to3_unlearning_is_separate_cpu_fixture": true,
+    "belnap_tests_live_fpga_alarm_parity_pos_and_neg": true
+  },
+  "exact_4to3_unlearning_cpu_fixture": {
+    "tiles_tested": 40,
+    "siblings_tested": 120,
+    "siblings_bit_exact": 120,
+    "sibling_damage_pp": 0.0,
+    "deleted_erased": "40/40",
+    "recovery_mags_unique": [
+      24
+    ],
+    "pass": true
+  },
+  "sol62_belnap_counterexamples": {
+    "ce1_stale_reject_pass": true,
+    "ce2_both_supersede_pass": true,
+    "both_pass": true
+  },
+  "four_chip_3speed_os": {
+    "turns_executed": 100,
+    "initial_l1_admissions": 40,
+    "genuine_l2_to_l1_promotions": 20,
+    "l1_to_l2_evictions": 28,
+    "full_6field_l2_readbacks_verified": 38,
+    "matched_60fact_retention_pct": 100.0,
+    "matched_60fact_ok": "60/60",
+    "night1_lag19_3facts_pct": 100.0,
+    "open_nl_2hop_acc_pct": 100.0,
+    "open_nl_3hop_acc_pct": 100.0,
+    "hop2_valid_wrong_bridge_control": "0/3 (c2_reached=3/3)",
+    "live_revisions_both_tiers_ok": "10/10",
+    "live_revision_ghosts": 0,
+    "belnap_pos_odd_caught": "10/10",
+    "belnap_neg_even_clean": "10/10",
+    "unseen_traps_abstained_pct": 100.0,
+    "live_3090_l3_unseen_rules_ok": "11/20",
+    "live_3090_l3_unseen_rules_acc_pct": 55.0,
+    "l1_hw_scan_us_median": 26.6,
+    "l2_ipu_scan_us_median": 290.98,
+    "l1_live_update_us_median": 78.69,
+    "l2_live_patch_us_median": 58.17,
+    "l3_3090_lan_ms_median": 91.05,
+    "kv260_ina260_w": 3.5,
+    "kv260_hw_counters": {
+      "q1_cnt": 110,
+      "q2_cnt": 23,
+      "belnap_cnt": 20,
+      "upsert_cnt": 100,
+      "slot_cnt": 23,
+      "edge_cnt": 0
+    },
+    "c2_ipu1_end": {
+      "dev_id": 1,
+      "n_total": 1011712,
+      "q_count": 119,
+      "p_count": 108,
+      "upload_ms": 172.44,
+      "elapsed_s": 45.48
+    },
+    "c2_quit_ack": 1,
+    "l3_3090_quit": {
+      "ok": true,
+      "queries": 21
+    }
+  },
+  "baselines_matched_60fact_stream": {
+    "rag_dev_calibrated_tau": 0.9899,
+    "float32_rag_append": {
+      "rev_ok": 0,
+      "rev_ghosts": 10,
+      "matched_60_ok": 50,
+      "traps_abstained": 20,
+      "belnap_odd_holonomy": "not_supported",
+      "unseen_operand_rules": "not_supported"
+    },
+    "float32_rag_supersession": {
+      "rev_ok": 10,
+      "rev_ghosts": 0,
+      "matched_60_ok": 60,
+      "traps_abstained": 20,
+      "belnap_odd_holonomy": "not_supported",
+      "unseen_operand_rules": "not_supported"
+    },
+    "lora_0pct_replay": {
+      "mode": "LoRA_0%_Replay",
+      "elapsed_s": 98.96,
+      "backward_calls": 200,
+      "kl_term_active": false,
+      "replay_pool_bytes_accessed": 0,
+      "matched_60fact_retention_pct": 0.0,
+      "matched_60fact_ok": "0/60",
+      "night1_lag19_3facts_pct": 0.0
+    },
+    "lora_replay_pool_kl": {
+      "mode": "LoRA_Replay_Pool+KL",
+      "elapsed_s": 162.6,
+      "backward_calls": 280,
+      "kl_term_active": true,
+      "replay_pool_bytes_accessed": 26370,
+      "matched_60fact_retention_pct": 85.0,
+      "matched_60fact_ok": "51/60",
+      "night1_lag19_3facts_pct": 100.0
+    }
+  },
+  "pass_checks": {
+    "all_100_turns_live_4chip_timed": false,
+    "full_6field_l2_readback_and_leto_promo": true,
+    "chained_open_nl_2hop_and_3hop_100pct": true,
+    "strong_valid_wrong_bridge_control_collapsed": true,
+    "live_revisions_both_tiers_100pct_0_ghost": true,
+    "belnap_pos_and_neg_100pct": true,
+    "matched_60fact_and_lag19_100pct": true,
+    "live_3090_l3_rules_ge_75pct": false,
+    "c2_cleanly_released": true
+  }
+}

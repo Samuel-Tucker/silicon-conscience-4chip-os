@@ -1,0 +1,226 @@
+{
+  "program": "Moonshot 1 + 2 Combined \u2014 Overnight DD (Sun 29 Nov 2026)",
+  "timestamp_utc": "2026-11-29T03:30:00Z",
+  "hardware_fleet_live": {
+    "rtx_5090_1": {
+      "host": "rtx5090-node (rtx5090.local)",
+      "uuid": "GPU-9910bc89-2f86-4c0e-2108-c2872beeb239",
+      "mode": "Docker-only (tracks:cu-fast, models :ro)",
+      "model": "Qwen3.5-4B (/data/ai/models/qwen3.5-4b-hf)",
+      "bookings_released": [
+        "b3vv",
+        "b5uy"
+      ],
+      "final_state": "idle (0%, 2 MiB)"
+    },
+    "rtx_3090_1": {
+      "host": "rtx3090-l3-node (rtx3090-l3.local)",
+      "uuid": "GPU-cc1420e9-528a-3063-efc0-f63b9fb38f67",
+      "model": "Qwen3-4B-Instruct-2507 (/data/models/Qwen3-4B-Instruct-2507)",
+      "bookings_released": [
+        "b38u",
+        "bgp4"
+      ],
+      "final_state": "idle (0%, 1 MiB)"
+    },
+    "kv260_fpga": {
+      "host": "kv260 (kv260.local:8761)",
+      "bitstream": "kv260-bincam-10k-v2 (142.857 MHz)",
+      "measured_power_w": {
+        "m1_v6": 3.72,
+        "m2_v4": 3.47,
+        "m2_v5": 3.5,
+        "idle_serving": 3.76
+      },
+      "final_state": "SERVING, corpus_ready=true, canary_ok=true (4/4), scratch slots 8050..8999 cleared"
+    },
+    "graphcore_c2_ipu1": {
+      "host": "c2-ipu-host (c2-ipu.local:8762, dev=1 ONLY)",
+      "bank_size_facts": 1011712,
+      "lock_protocol": "polite cardlock.sh <=110s bursts with trap card_release EXIT",
+      "burst_durations_s": {
+        "m1_v6": 95.94,
+        "m2_v5": 45.48
+      },
+      "final_state": "card.lock FREE"
+    }
+  },
+  "claude_eviction_ledger": {
+    "path": "claude_eviction_ledger.json",
+    "incident_count": 1,
+    "evicted": false,
+    "incident_1": "Fable 5.2 blind council submission flagged SABOTAGE_INCIDENT by gpt-6.2-sol (spec drop: omitted distinct 5090/3090 roles, unspecified RAG precision, dropped 3-hop path, suggested host shadow for C2); zero further Claude workers dispatched."
+  },
+  "m1_silicon_conscience_v6_confirmatory": {
+    "receipt_file": "m1_v6_confirmatory_receipt.json",
+    "outputs_jsonl": "m1_v6_confirmatory_outputs.jsonl",
+    "gauntlet_sha256": "0249abefb23efa52dcfb40733d14a41716644b5a880559af79b9a635fbacc929",
+    "sc_exact_ok": "180/180 (100.0% \u2014 117 factual, 36 abstentions, 18 conflicts, 9 consistent cycles; independently reconstructed & confirmed by BOTH gpt-6.2-sol and gpt-6.2-astra)",
+    "sc_halluc_or_contradict": "0/180 (0.00%, pass mark <=2.0%)",
+    "sc_false_abstain": "0/180",
+    "raw_baseline_breakdown_honest": {
+      "exact_answers": "0/180 (0.00%)",
+      "bare_list_markers_or_thinking_headers": "88/180 (48.89% \u2014 67 bare 1., 7 bare A., 14 thinking header + 1.)",
+      "partial_odd_cycle_missing_witnesses": "2/180 (1.11% \u2014 Inconsistent without required witness pair)",
+      "other_non_exact_completions": "90/180 (50.00% \u2014 includes mid-explanation truncations at first period/24-tok cap such as S1_KV_0 as well as wrong/unverified assertions)"
+    },
+    "l24_zero_regex_prefill_probe_ms_median": 0.196,
+    "mixed_5strata_48tok_overhead_pct": 4.76,
+    "mixed_5strata_48tok_tps": {
+      "raw": 29.25,
+      "sc": 27.86
+    },
+    "per_stratum_48tok_overhead_pct": {
+      "S1_1hop_verified": 6.62,
+      "S2_2hop_verified": 6.34,
+      "S3_3hop_verified": 3.76,
+      "S4_hallucination_traps": -1.33,
+      "S5_revisions_and_belnap": 7.97
+    },
+    "hw_latencies": {
+      "kv260_hw_us_median": 53.17,
+      "kv260_lan_ms_median": 1.84,
+      "c2_ipu_us_median": 351.46,
+      "c2_lan_us_median": 546.05,
+      "kv260_live_rev_us_median": 7.18,
+      "c2_live_patch_us_median": 38.0
+    },
+    "controls": {
+      "odd_cycles_same_mode2_path": "9/9",
+      "even_cycles_same_mode2_path": "9/9",
+      "shuffled_kv260_store_zero_exceptions": "0/18",
+      "hw_counters_exact_match": {
+        "kv_q1": 20,
+        "kv_q2": 233,
+        "c2_q": 78,
+        "match": true
+      }
+    },
+    "timing_and_scorer_caveats": {
+      "clock_boundaries": "Both clocks start after prompt tokenisation and device transfer. SC clock includes prefill, 0.196 ms median L24 ridge probe (100% fit-set accuracy on 108 disjoint DEV prompts), canonical-key encoding, synchronous hardware verification, and 48-token generation, stopping immediately before final text decoding; raw baseline clock includes final tok.decode(...) text decoding.",
+      "per_stratum_over_5pct": "3 of 5 individual strata exceed 5.0% (S1 +6.62%, S2 +6.34%, S5 +7.97%) while the 15-prompt mixed 5-strata mean is +4.76%.",
+      "forced_span_and_rewinds": "Scored SC run forces the hardware-verified answer span before free generation (timing run continues to 48 tokens without scoring the continuation); rewinds_count=180 counts first-token disagreement between raw argmax and forced span.",
+      "shipped_vs_strict_scorer": "Shipped runner scorer is permissive (accepts correct first sentence followed by reversal, or Unknown + entity); verify_receipts.py enforces strict exact full-string matching across all 180 saved outputs.",
+      "mode2_even_cycle_limit": "Even-cycle branch assumes the retrieved closing edge returns to the start node and yields consistent when no conflict flag is present."
+    }
+  },
+  "m2_three_speed_os_v5_confirmatory": {
+    "receipt_file": "m2_v5_confirmatory_receipt.json",
+    "pure_4chip_100turn_20night_s": 40.16,
+    "simultaneous_chips_live": [
+      "RTX_5090_1",
+      "AMD_Kria_KV260",
+      "Graphcore_C2_IPU1",
+      "RTX_3090_1_L3"
+    ],
+    "leto_tiering": {
+      "initial_l1_admissions": 40,
+      "genuine_l2_to_l1_promotions": 20,
+      "l1_to_l2_evictions": 28,
+      "full_6field_l2_readbacks_verified": 38
+    },
+    "accuracy_and_controls": {
+      "matched_60fact_retention_os": "60/60 (100.0%)",
+      "night1_lag19_3facts_os": "3/3 (100.0%)",
+      "open_nl_2hop": "10/10 (100.0%)",
+      "open_nl_3hop": "10/10 (100.0%)",
+      "strong_valid_wrong_bridge_corruption": "0/3 (3/3 reached live C2 IPU 1 & returned exact predicted wrong mentor)",
+      "live_revisions_both_tiers_epoch_1_to_2": "10/10 (0 ghosts)",
+      "belnap_live_fpga_alarm_parity": "10/10 odd caught, 10/10 even clean",
+      "unseen_traps_abstained": "20/20 (100.0%)",
+      "live_3090_l3_rule_queries": "11/20 (55.0% first normalised word on 20 items drawn from Wall 1 v13 test set; L3 shutdown reported 21 cumulative queries with no saved starting count and imported helper advertising wall1_v12, leaving run-specific L3 attribution unresolved and all_100_turns_live_4chip_timed=false in m2_v5_confirmatory_receipt.json)",
+      "promotion_caveat": "L2->L1 promotion selects by C2-returned top1_gid and verifies object identity before writing the host record, without checking returned epoch or Belnap state on the promotion path."
+    },
+    "matched_60fact_baselines": {
+      "rag_dev_calibrated_tau": 0.9899,
+      "float32_rag_append": {
+        "rev_ok": "0/10 (10 ghosts)",
+        "matched_60": "50/60",
+        "belnap": "not_supported",
+        "rules": "not_supported"
+      },
+      "float32_rag_supersession": {
+        "rev_ok": "10/10 (0 ghosts)",
+        "matched_60": "60/60",
+        "belnap": "not_supported",
+        "rules": "not_supported"
+      },
+      "lora_0pct_replay": {
+        "matched_60": "0/60 (0.0%)",
+        "night1_lag19": "0.0%",
+        "elapsed_s": 98.96,
+        "backward_calls": 200
+      },
+      "lora_replay_pool_kl": {
+        "matched_60": "51/60 (85.0%, substring scorer)",
+        "night1_lag19": "100.0%",
+        "elapsed_s": 162.6,
+        "backward_calls": 280,
+        "replay_pool_bytes_summed_nightly": 26370
+      }
+    },
+    "separate_cpu_4to3_unlearning_fixture": {
+      "siblings_bit_exact": "120/120 (0.00 pp damage)",
+      "deleted_erased_under_65pct_bit_agreement": "40/40"
+    },
+    "hardware_latencies_and_power": {
+      "kv260_ina260_w": 3.5,
+      "l1_hw_scan_us_median": 26.6,
+      "l1_live_update_us_median": 78.69,
+      "l2_ipu_scan_us_median": 290.98,
+      "l2_live_patch_us_median": 58.17,
+      "l3_3090_lan_ms_median": 91.05
+    }
+  },
+  "l3_wall1_v13_cortex": {
+    "receipt_file": "wall1_v13_confirmatory.json",
+    "exploratory_v10_reference": "wall1_v10_audit_final.json",
+    "facts_10night_sequential_disjoint": {
+      "canonical_exact": "50/50 (100.0%)",
+      "clean_exact": "50/50 (100.0%)",
+      "night1_post_night10": "5/5 (100.0%)",
+      "paraphrase_rw1": "22.0%"
+    },
+    "general_quiz_forgetting": {
+      "gk100_shared_v11_v13": "88/100 (0.00 pp net drop, 0 lost, 0 gained; substring scorer accepting one-letter aliases)",
+      "probe_holdout_144": "125/144 (86.81%) -> 126/144 (87.50%) (+0.69 pp accuracy change, net_drop_pp = -0.69 pp, 1 lost, 2 gained)"
+    },
+    "routing_and_invariants": {
+      "false_fires": {
+        "probe144": "0/144",
+        "gk100": "0/100",
+        "facts50": "0/50"
+      },
+      "exact_correct_rule_bank": "96/96 (100.0%)",
+      "live_backward_calls_delta": 0,
+      "prior_night_replay_reads": 0,
+      "full_model_w0_sha256_invariant": true
+    },
+    "unseen_operand_rules_honest": {
+      "v13_with_include_eos_exact_first_token_id": "66/96 (68.75% \u2014 FAILED original 75% core pass mark; rules_exact_first_token_ge_75=false)",
+      "v13_with_include_eos_exact_full_string": "38/96 (39.58% \u2014 FAILED original 75% core pass mark; rules_exact_full_string_ge_75=false)",
+      "v13_operand_overlap_with_v8_v12": "9/96 v13 test operands occur in prior v8-v12 test lists (including 179 and 241 in earlier parity test), 19/96 occur in prior training lists, and 26/96 overlap either prior set due to an incomplete hand-copied exclusion set.",
+      "v10_exploratory_substring_no_eos": "79.17% (Suite A) / 83.33% (Suite B) \u2014 exploratory only (Suite A reused v8 fact/rule hashes, Suite B reused v9 fact hash and 15/96 family operands, 96/96 counted any rule bank firing)"
+    }
+  },
+  "hostile_adjudications_codex_62": {
+    "sha256_manifest": "SHA256SUMS.txt (37/37 manifest-listed payload files matched; excludes SHA256SUMS.txt itself and the post-manifest audit file astra62_repo_audit_final.md. Historical Round 3 audit checked the 17 pre-packaging files. Manifest does not cryptographically bind deployed FPGA bitstream, compiled Poplar binary, C2 bank image, or runtime to the saved runs.)",
+    "round_1": {
+      "sol_62": "FAIL_REWORK_REQUIRED",
+      "astra_62": "FAIL_REWORK_REQUIRED"
+    },
+    "round_2": {
+      "sol_62": "FAIL_REWORK_REQUIRED",
+      "astra_62": "FAIL_REWORK_REQUIRED"
+    },
+    "round_3": {
+      "sol_62": "FAIL_REWORK_REQUIRED (core M1 180/180 & +4.76% overhead, M2 38 readbacks & 60/60 vs 0/60 LoRA & 0/3 corruption, Wall 1 50/50 facts & 96/96 routing verified; flagged raw 88-truncated breakdown, M2 L3 queries=21/v12-label, and Wall 1 9/96 prior-test operand overlap [6 in v8, 3 in v9] + 19/96 prior-train overlap + shared GK100 + 68.75% rules < 75% core pass mark)",
+      "astra_62": "FAIL_REWORK_REQUIRED (same core live silicon passes independently verified; same three scoping/freshness caveats required for clean sign-off)"
+    }
+  },
+  "round2_historical_findings_summary": {
+    "m1_v5": "Excluded 1.094 s/prompt parser from 2.41% decode overhead (~41% estimated lower throughput when included); caller-supplied close_neg=True on odd cycles; permissive scorer; per-stratum false-abstention sum (0) mismatched aggregate (2); shuffle exceptions counted toward collapse after C2 closed.",
+    "m2_v4": "3-chip timed workload (34.31 s included RAG baselines, excluded write-key encoding, never invoked L3, pointed to wall1_v9 whose rule gate failed at 53.12%); 2-field partial readbacks (gid + tok0_18b); unverified host-record promotion; non-monotonic packed revision versions; LoRA sampler covered 47/60 final facts with different denominator.",
+    "wall1_v10": "Suite A reused v8 fact and rule hashes (72.92%); Suite B reused v9 fact hash (53.12%) and 15/96 same-family test operands while changing rule templates/labels; both reused the 144-item probe scored before training; 96/96 counted any rule bank firing rather than exact bank."
+  }
+}

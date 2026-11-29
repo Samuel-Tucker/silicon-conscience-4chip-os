@@ -1,0 +1,103 @@
+{
+  "version": "wall1_v8_audit_hardened_fresh_sealed",
+  "model_name": "Qwen3-4B-Instruct",
+  "model_dims": {
+    "L": 36,
+    "D": 2560,
+    "D_ff": 9728
+  },
+  "keep_corpus_leak_check": "filtered strictly against probe_dev ONLY (0 probe_holdout access)",
+  "fresh_sealed_commit": {
+    "fresh_sealed50_seed": 202611299,
+    "fresh_sealed50_sha256": "0bf59114b32dcb70f79cd8c0b7e4579e04804092a28efc96e611a28be418b18b",
+    "fresh_sealed_rules_sha256": "62e48d5634a7aeb51bf67321a8833ede4fb1823fbc88fdb6d5cf4e5eb6e07aea",
+    "probe_holdout_sha256": "f3a7925d8e0b823ad2f7ff75e16943dc54120699eabc72ede0c61084f4a6de8c",
+    "full_model_w0_sha256": "53c353ecffb5fb675dd3395adf6f78e08115b2e513c3a2381582688bd51898f0"
+  },
+  "frozen_baselines": {
+    "probe_dev": {
+      "acc": 96.04,
+      "n_correct": 218,
+      "n_total": 227
+    },
+    "probe_holdout": {
+      "acc": 86.81,
+      "n_correct": 125,
+      "n_total": 144
+    }
+  },
+  "fresh_sealed_10night": {
+    "architecture_disclosure": "Dual-subspace FP32 sidecars (Fact Bank + Rule Bank) switched by immutable L24 cosine gate on frozen BF16 W_0",
+    "train_elapsed_s": 100.15,
+    "total_elapsed_s": 126.53,
+    "live_backward_calls_delta": 0,
+    "train_replay_reads_enforced": 0,
+    "full_model_w0_sha256_before": "53c353ecffb5fb675dd3395adf6f78e08115b2e513c3a2381582688bd51898f0",
+    "full_model_w0_sha256_after": "53c353ecffb5fb675dd3395adf6f78e08115b2e513c3a2381582688bd51898f0",
+    "full_model_w0_sha256_invariant": true,
+    "sufficient_stats_mib": 8152.14,
+    "facts_exact_acc": 100.0,
+    "facts_exact_clean_acc": 98.0,
+    "facts_paraphrase_rw1_acc": 28.0,
+    "night1_post_night10_retention_pct": 100.0,
+    "rules_unseen_test_ops": {
+      "F1_VEXN_CODE": 62.5,
+      "F2_DRAL_ZONE": 91.67,
+      "F3_MYRK_RANK": 75.0,
+      "F4_TAVQ_BAND": 62.5,
+      "mean": 72.92
+    },
+    "probe_eval": {
+      "acc": 86.81,
+      "net_drop_pp": 0.0,
+      "lost": 2,
+      "gained": 2,
+      "base_correct": 125,
+      "cur_correct": 125,
+      "n_total": 144
+    },
+    "gate_audit": {
+      "false_fires_on_probe": "0/144",
+      "false_fires_on_facts": "0/50",
+      "true_fires_on_rules": "96/96",
+      "protos": [
+        {
+          "name": "F1_VEXN_CODE",
+          "tau": 0.938918262720108,
+          "max_neg": 0.8792,
+          "min_train": 0.9986
+        },
+        {
+          "name": "F2_DRAL_ZONE",
+          "tau": 0.9456900358200073,
+          "max_neg": 0.8932,
+          "min_train": 0.9982
+        },
+        {
+          "name": "F3_MYRK_RANK",
+          "tau": 0.9414649903774261,
+          "max_neg": 0.8861,
+          "min_train": 0.9968
+        },
+        {
+          "name": "F4_TAVQ_BAND",
+          "tau": 0.9476416409015656,
+          "max_neg": 0.8991,
+          "min_train": 0.9962
+        }
+      ]
+    },
+    "max_old_key_leakage": {
+      "fp64": 0.001053869927132785,
+      "bf16_merged": 0.009930028899040457
+    }
+  },
+  "pass_checks": {
+    "facts_ge_75": true,
+    "rules_ge_75": false,
+    "holdout_drop_le_1p5": true,
+    "zero_backprop_live_guard": true,
+    "zero_train_replay_enforced": true,
+    "full_model_w0_sha_invariant": true
+  }
+}

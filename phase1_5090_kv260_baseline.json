@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-11-29T01:11:04Z",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "model_path": "/models/qwen3.5-4b-hf",
+  "load_s": 7.75,
+  "kv260_endpoint": "http://kv260.local:8761",
+  "kv260_health": {
+    "magic": "0x42433230",
+    "cap": "0x27104010",
+    "bank_info": "0x60400010",
+    "pl_mhz": 142.857,
+    "ina260_w": 3.49,
+    "state": "SERVING",
+    "corpus_ready": true,
+    "ready_source": "manifest_canaries",
+    "corpus_sha256": "406404c523f5f572bbbdc11219cd569d62979136138ee71c34bddb8841289da5",
+    "canary_ok": true,
+    "canary_checked": 4,
+    "generation": 0,
+    "last_scan_valid_cnt": 10000,
+    "last_verified_valid_cnt": 10000
+  },
+  "kv260_lan_bench": {
+    "n_iters": 60,
+    "1hop_lan_ms": {
+      "median": 1.76,
+      "p95": 1.89,
+      "mean": 1.77
+    },
+    "1hop_hw_us_sample": 26.6,
+    "2hop_lan_ms": {
+      "median": 1.823,
+      "p95": 1.959,
+      "mean": 1.831
+    },
+    "2hop_hw_us_sample": 53.207,
+    "belnap_3hop_odd_lan_ms": {
+      "median": 1.396,
+      "p95": 1.515
+    },
+    "belnap_3hop_alarm_verified": true
+  },
+  "decode_bench": {
+    "n_layers": 32,
+    "raw": {
+      "mode": "raw",
+      "total_toks": 256,
+      "elapsed_s": 8.3266,
+      "tok_per_s": 30.74,
+      "ms_per_tok": 32.526,
+      "kv260_calls": 0
+    },
+    "sync_clause8": {
+      "mode": "sync_clause8",
+      "total_toks": 256,
+      "elapsed_s": 8.1635,
+      "tok_per_s": 31.36,
+      "ms_per_tok": 31.889,
+      "kv260_calls": 28,
+      "overhead_pct": -2.02
+    },
+    "async_clause8": {
+      "mode": "async_clause8",
+      "total_toks": 256,
+      "elapsed_s": 8.2884,
+      "tok_per_s": 30.89,
+      "ms_per_tok": 32.377,
+      "kv260_calls": 28,
+      "overhead_pct": -0.49
+    },
+    "async_every2": {
+      "mode": "async_every2",
+      "total_toks": 256,
+      "elapsed_s": 8.502,
+      "tok_per_s": 30.11,
+      "ms_per_tok": 33.211,
+      "kv260_calls": 124,
+      "overhead_pct": 2.05
+    }
+  }
+}

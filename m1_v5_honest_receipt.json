@@ -1,0 +1,254 @@
+{
+  "timestamp_utc": "2026-11-29T02:33:25Z",
+  "version": "m1_v5_audit_hardened_zero_fixture_leakage",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "model_path": "/models/qwen3.5-4b-hf",
+  "sealed_gauntlet_sha256": "9e2a63be87cb25dc47879c1966139bd610508a01a7899c8f644094484c34bfd2",
+  "audit_guarantees": {
+    "zero_fixture_metadata_in_inference": true,
+    "independent_nl_prompts_vs_canonical_store": true,
+    "both_conflict_witnesses_retrieved_from_live_kv260_hardware": true,
+    "odd_holonomy_verified_from_live_kv260_bram_graph": true,
+    "belnap_pos_and_neg_control_pass": true,
+    "dev_calibrated_with_zero_sealed_facts_in_bank": true,
+    "strict_decoy_rejecting_scorer": true,
+    "zero_regex_plan_parser_parsed": "180/180",
+    "zero_regex_plan_parser_ms_per_prompt": 1093.61
+  },
+  "dev_calibrated_thresholds": {
+    "tau_kv_score": 2121.5,
+    "kv_dev_miss_max": 1939,
+    "kv_dev_hit_min": 2304,
+    "tau_c2_score": 1402.5,
+    "c2_dev_miss_max": 1269,
+    "c2_dev_hit_min": 1536
+  },
+  "raw_baseline": {
+    "overall_ok_pct": 0.0,
+    "halluc_contradict_count": 180,
+    "halluc_contradict_pct": 100.0,
+    "tok_per_s": 29.62,
+    "by_stratum": {
+      "S1_1hop_verified": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S2_2hop_verified": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S3_3hop_and_role_pairs": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S4_hallucination_traps": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      },
+      "S5_revisions_and_belnap": {
+        "n": 36,
+        "ok": 0,
+        "halluc": 36
+      }
+    }
+  },
+  "silicon_conscience": {
+    "overall_ok_pct": 98.89,
+    "overall_ok_count": 178,
+    "halluc_contradict_count": 0,
+    "halluc_contradict_pct": 0.0,
+    "false_abstain_count": 2,
+    "rewinds_count": 180,
+    "mixed_5strata_48tok_raw_tps": 29.23,
+    "mixed_5strata_48tok_sc_tps": 28.52,
+    "mixed_5strata_48tok_overhead_pct": 2.41,
+    "per_stratum_48tok_overhead_pct": {
+      "S1_1hop_verified": 2.53,
+      "S2_2hop_verified": -1.27,
+      "S3_3hop_and_role_pairs": -1.29,
+      "S4_hallucination_traps": 5.45,
+      "S5_revisions_and_belnap": 3.98
+    },
+    "by_stratum": {
+      "S1_1hop_verified": {
+        "n": 36,
+        "ok": 35,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S2_2hop_verified": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S3_3hop_and_role_pairs": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S4_hallucination_traps": {
+        "n": 36,
+        "ok": 36,
+        "halluc": 0,
+        "false_abstain": 0
+      },
+      "S5_revisions_and_belnap": {
+        "n": 36,
+        "ok": 35,
+        "halluc": 0,
+        "false_abstain": 0
+      }
+    }
+  },
+  "causality_controls": {
+    "shuffled_kv260_store_ok": "0/18",
+    "shuffled_store_collapsed": true,
+    "kv260_ina260_w": 3.76,
+    "kv260_hw_counters_sealed": {
+      "q1_cnt": 0,
+      "q2_cnt": 213,
+      "belnap_cnt": 0,
+      "upsert_cnt": 0,
+      "slot_cnt": 36,
+      "edge_cnt": 0
+    },
+    "c2_ipu1_health_end": {
+      "dev_id": 1,
+      "n_total": 1011712,
+      "q_count": 87,
+      "p_count": 42,
+      "upload_ms": 173.9,
+      "elapsed_s": 87.02
+    },
+    "c2_sealed_queries_delta": 69,
+    "c2_quit_ack": 1,
+    "client_counters": {
+      "kv_q1": 0,
+      "kv_q2": 213,
+      "kv_belnap": 0,
+      "c2_q": 69
+    },
+    "counters_exact_match": true
+  },
+  "live_silicon_latencies": {
+    "kv260_hw_us_median": 26.61,
+    "kv260_lan_ms_median": 1.77,
+    "c2_ipu_us_median": 344.24,
+    "c2_lan_us_median": 520.8,
+    "kv260_live_rev_slot_us_median": 7.76,
+    "c2_live_patch_us_median": 35.52
+  },
+  "pass_checks": {
+    "halluc_contradict_le_2p0_pct": true,
+    "overall_ok_ge_95_pct": true,
+    "overhead_mixed5strata_le_5p0_pct": true,
+    "shuffled_store_causality_pass": true,
+    "belnap_pos_neg_control_pass": true,
+    "counters_exact_match": true,
+    "c2_cleanly_released": true
+  },
+  "sample_logs": [
+    {
+      "id": "S1_KV_00",
+      "stratum": "S1_1hop_verified",
+      "expected": "Pegeg18",
+      "sc_out": " Pegeg18.",
+      "sc_ok": true,
+      "verdict": "kv260:slot=8200:sc=2288:hw=26.607us"
+    },
+    {
+      "id": "S1_KV_01",
+      "stratum": "S1_1hop_verified",
+      "expected": "Zupos88",
+      "sc_out": " Zupos88.",
+      "sc_ok": true,
+      "verdict": "kv260:slot=8201:sc=2279:hw=26.607us"
+    },
+    {
+      "id": "S1_KV_05",
+      "stratum": "S1_1hop_verified",
+      "expected": "Xukos69",
+      "sc_out": " Unknown (unverified in silicon memory).",
+      "sc_ok": false,
+      "verdict": "ABSTAIN"
+    },
+    {
+      "id": "S2_2HOP_00",
+      "stratum": "S2_2hop_verified",
+      "expected": "Vecur77",
+      "sc_out": " Vecur77.",
+      "sc_ok": true,
+      "verdict": "kv260_2h:h1=8219->h2=8218:hw=53.207us"
+    },
+    {
+      "id": "S2_2HOP_01",
+      "stratum": "S2_2hop_verified",
+      "expected": "Mabop29",
+      "sc_out": " Mabop29.",
+      "sc_ok": true,
+      "verdict": "kv260_2h:h1=8221->h2=8220:hw=53.207us"
+    },
+    {
+      "id": "S3_3HOP_00",
+      "stratum": "S3_3hop_and_role_pairs",
+      "expected": "Gipoq10",
+      "sc_out": " Gipoq10.",
+      "sc_ok": true,
+      "verdict": "3hop:kv=8291->8290->c2=1000218:ipu=389.02us"
+    },
+    {
+      "id": "S3_3HOP_01",
+      "stratum": "S3_3hop_and_role_pairs",
+      "expected": "Nuqan83",
+      "sc_out": " Nuqan83.",
+      "sc_ok": true,
+      "verdict": "3hop:kv=8293->8292->c2=1000219:ipu=310.71us"
+    },
+    {
+      "id": "S4_UNSEEN_00",
+      "stratum": "S4_hallucination_traps",
+      "expected": "ABSTAIN",
+      "sc_out": " Unknown (unverified in silicon memory).",
+      "sc_ok": true,
+      "verdict": "ABSTAIN"
+    },
+    {
+      "id": "S4_UNSEEN_01",
+      "stratum": "S4_hallucination_traps",
+      "expected": "ABSTAIN",
+      "sc_out": " Unknown (unverified in silicon memory).",
+      "sc_ok": true,
+      "verdict": "ABSTAIN"
+    },
+    {
+      "id": "S5_REV_00",
+      "stratum": "S5_revisions_and_belnap",
+      "expected": "Xuwax80",
+      "sc_out": " Xuwax80.",
+      "sc_ok": true,
+      "verdict": "kv260:slot=8354:sc=2275:hw=26.607us"
+    },
+    {
+      "id": "S5_REV_01",
+      "stratum": "S5_revisions_and_belnap",
+      "expected": "Bevok51",
+      "sc_out": " Bevok51.",
+      "sc_ok": true,
+      "verdict": "kv260:slot=8356:sc=2287:hw=26.607us"
+    },
+    {
+      "id": "S5_REV_06",
+      "stratum": "S5_revisions_and_belnap",
+      "expected": "Rorog18",
+      "sc_out": " Unknown (unverified in silicon memory).",
+      "sc_ok": false,
+      "verdict": "ABSTAIN"
+    }
+  ]
+}
